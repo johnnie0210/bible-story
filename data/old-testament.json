@@ -1,0 +1,2014 @@
+{
+  "version": 1,
+  "scope": "old_testament",
+  "eras": [
+    {
+      "id": "creation",
+      "name": "창조와 타락",
+      "range": "연대 미상 – 약 BC 2000",
+      "summary": "하나님이 세상을 만들고 첫 사람을 두신 시작. 하지만 사람의 불순종으로 죄가 들어오고, 하나님과의 관계가 깨지면서 이야기가 시작된다."
+    },
+    {
+      "id": "patriarch",
+      "name": "족장 시대",
+      "range": "약 BC 2000–1800",
+      "summary": "하나님이 아브라함을 부르시고 한 민족을 만들겠다고 약속하신 시대. 아브라함, 이삭, 야곱, 요셉으로 이어지는 믿음의 가족 이야기가 중심이다."
+    },
+    {
+      "id": "exodus",
+      "name": "출애굽과 광야",
+      "range": "약 BC 1446–1406",
+      "summary": "애굽의 노예였던 이스라엘 백성이 모세를 통해 해방되어, 광야를 지나 약속의 땅을 향해 가는 시대. 십계명과 언약이 주어졌다."
+    },
+    {
+      "id": "judges",
+      "name": "가나안 정착과 사사 시대",
+      "range": "약 BC 1406–1050",
+      "summary": "약속의 땅에 정착한 뒤, 왕이 없던 시절에 사사들이 일어나 백성을 구원한 시대. 룻의 이야기도 이 시기에 일어난다."
+    },
+    {
+      "id": "united",
+      "name": "통일왕국",
+      "range": "약 BC 1050–931",
+      "summary": "사울, 다윗, 솔로몬이 차례로 다스린 통일왕국의 시대. 다윗 언약을 통해 메시아의 약속이 이어진다."
+    },
+    {
+      "id": "divided",
+      "name": "분열왕국",
+      "range": "BC 931–586",
+      "summary": "솔로몬 이후 왕국이 남북으로 갈라져, 엘리야와 이사야, 예레미야 같은 선지자들이 외친 시대. 결국 두 왕국 모두 멸망한다."
+    },
+    {
+      "id": "exile",
+      "name": "포로기와 귀환",
+      "range": "BC 586–430",
+      "summary": "바벨론 포로 생활과 귀환의 시대. 다니엘과 에스더의 믿음, 에스라와 느헤미야의 회복으로 이야기가 이어지며, 말라기의 예언으로 구약이 마무리된다."
+    }
+  ],
+  "events": [
+    {
+      "id": "creation",
+      "title": "세상 창조",
+      "era": "creation",
+      "date": "연대 미상",
+      "date_order": 1,
+      "refs": [
+        "창 1:1-2:3"
+      ],
+      "summary": "하나님이 엿새 동안 하늘과 땅, 바다와 뭍, 해와 달과 별, 식물과 동물, 그리고 사람을 만드셨다. 만드신 모든 것을 보시고 매우 만족하셨다.",
+      "people": [
+        "adam",
+        "eve"
+      ],
+      "turning_point": true,
+      "prev": null,
+      "next": "garden"
+    },
+    {
+      "id": "garden",
+      "title": "에덴 동산과 첫 사람",
+      "era": "creation",
+      "date": "연대 미상",
+      "date_order": 2,
+      "refs": [
+        "창 2:4-25"
+      ],
+      "summary": "하나님이 에덴에 동산을 꾸미시고 첫 사람 아담을 두셨다. 아담에게 동산을 돌보게 하시고, 갈빗대로 하와를 만드셔서 함께 살게 하셨다.",
+      "people": [
+        "adam",
+        "eve"
+      ],
+      "turning_point": false,
+      "prev": "creation",
+      "next": "fall"
+    },
+    {
+      "id": "fall",
+      "title": "아담과 하와의 타락",
+      "era": "creation",
+      "date": "연대 미상",
+      "date_order": 3,
+      "refs": [
+        "창 3:1-24"
+      ],
+      "summary": "뱀이 하와를 속여, 하나님이 먹지 말라고 하신 선악을 알게 하는 나무의 열매를 먹게 했다. 아담도 함께 먹고, 두 사람은 동산에서 쫓겨나게 되었다. 이 일로 죄가 세상에 들어왔다.",
+      "people": [
+        "adam",
+        "eve"
+      ],
+      "turning_point": true,
+      "prev": "garden",
+      "next": "cain-abel"
+    },
+    {
+      "id": "cain-abel",
+      "title": "가인과 아벨",
+      "era": "creation",
+      "date": "연대 미상",
+      "date_order": 4,
+      "refs": [
+        "창 4:1-16"
+      ],
+      "summary": "아담의 두 아들 중, 농부 가인은 동생 아벨을 시기하여 죽였다. 하나님은 가인에게 죄를 물으셨고, 가인은 땅에서 떠돌게 되었다.",
+      "people": [
+        "cain",
+        "abel",
+        "adam",
+        "eve"
+      ],
+      "turning_point": false,
+      "prev": "fall",
+      "next": "noah"
+    },
+    {
+      "id": "noah",
+      "title": "홍수와 노아의 방주",
+      "era": "creation",
+      "date": "연대 미상",
+      "date_order": 5,
+      "refs": [
+        "창 6:9-9:17"
+      ],
+      "summary": "사람들의 악이 가득해지자 하나님이 홍수로 세상을 심판하기로 하셨다. 의로운 노아는 방주를 지어 가족과 동물들을 태웠고, 홍수 뒤 하나님은 다시는 물로 세상을 심판하지 않겠다는 무지개 약속을 주셨다.",
+      "people": [
+        "noah"
+      ],
+      "turning_point": true,
+      "prev": "cain-abel",
+      "next": "babel"
+    },
+    {
+      "id": "babel",
+      "title": "바벨탑",
+      "era": "creation",
+      "date": "연대 미상",
+      "date_order": 6,
+      "refs": [
+        "창 11:1-9"
+      ],
+      "summary": "사람들이 하늘에 닿는 탑을 쌓아 이름을 떨치려 하자, 하나님이 언어를 뒤섞어 사람들을 온 땅으로 흩어지게 하셨다.",
+      "people": [],
+      "turning_point": true,
+      "prev": "noah",
+      "next": "abraham-called"
+    },
+    {
+      "id": "abraham-called",
+      "title": "아브라함의 부름",
+      "era": "patriarch",
+      "date": "약 BC 2000",
+      "date_order": 7,
+      "refs": [
+        "창 12:1-9"
+      ],
+      "summary": "하나님이 아브라함에게 고향과 친척을 떠나 가나안으로 가라고 하셨다. 아브라함을 큰 민족으로 만들고, 그를 통해 온 세상이 복을 받게 하겠다는 약속도 주셨다.",
+      "people": [
+        "abraham",
+        "sarah"
+      ],
+      "turning_point": true,
+      "prev": "babel",
+      "next": "abraham-covenant"
+    },
+    {
+      "id": "abraham-covenant",
+      "title": "언약과 할례",
+      "era": "patriarch",
+      "date": "약 BC 2000",
+      "date_order": 8,
+      "refs": [
+        "창 15:1-21",
+        "창 17:1-27"
+      ],
+      "summary": "하나님이 아브라함과 언약을 맺고, 자손이 하늘의 별처럼 많아질 것이라고 약속하셨다. 언약의 표시로 할례를 주셨다.",
+      "people": [
+        "abraham",
+        "sarah"
+      ],
+      "turning_point": false,
+      "prev": "abraham-called",
+      "next": "sodom"
+    },
+    {
+      "id": "sodom",
+      "title": "소돔과 고모라",
+      "era": "patriarch",
+      "date": "약 BC 1950",
+      "date_order": 9,
+      "refs": [
+        "창 18:16-19:29"
+      ],
+      "summary": "소돔과 고모라의 죄가 커지자 하나님이 두 성을 심판하셨다. 아브라함의 조카 롯과 그 가족은 천사들의 도움으로 성을 빠져나왔다.",
+      "people": [
+        "abraham"
+      ],
+      "turning_point": false,
+      "prev": "abraham-covenant",
+      "next": "isaac-born"
+    },
+    {
+      "id": "isaac-born",
+      "title": "이삭 탄생",
+      "era": "patriarch",
+      "date": "약 BC 1950",
+      "date_order": 10,
+      "refs": [
+        "창 21:1-7"
+      ],
+      "summary": "하나님이 약속하신 대로, 아브라함이 백 살이 되고 사라가 아흔 살이 되었을 때 아들 이삭이 태어났다. 오래 기다린 약속이 이루어진 것이다.",
+      "people": [
+        "abraham",
+        "sarah",
+        "isaac"
+      ],
+      "turning_point": true,
+      "prev": "sodom",
+      "next": "isaac-sacrifice"
+    },
+    {
+      "id": "isaac-sacrifice",
+      "title": "이삭을 바치라",
+      "era": "patriarch",
+      "date": "약 BC 1950",
+      "date_order": 11,
+      "refs": [
+        "창 22:1-19"
+      ],
+      "summary": "하나님이 아브라함에게 아들 이삭을 바치라고 하셨다. 아브라함이 순종하자 하나님이 그를 막으시고, 대신 준비하신 숫양을 바치게 하셨다.",
+      "people": [
+        "abraham",
+        "isaac"
+      ],
+      "turning_point": false,
+      "prev": "isaac-born",
+      "next": "jacob-esau"
+    },
+    {
+      "id": "jacob-esau",
+      "title": "야곱과 에서",
+      "era": "patriarch",
+      "date": "약 BC 1900",
+      "date_order": 12,
+      "refs": [
+        "창 25:19-34",
+        "창 27:1-45"
+      ],
+      "summary": "쌍둥이 형제 중 동생 야곱이 형 에서의 장자권과 아버지의 축복을 가로챘다. 에서는 분노했고, 야곱은 고향을 떠나 도망가게 되었다.",
+      "people": [
+        "jacob",
+        "esau",
+        "rebekah",
+        "isaac"
+      ],
+      "turning_point": false,
+      "prev": "isaac-sacrifice",
+      "next": "jacob-ladder"
+    },
+    {
+      "id": "jacob-ladder",
+      "title": "야곱의 사다리 꿈",
+      "era": "patriarch",
+      "date": "약 BC 1900",
+      "date_order": 13,
+      "refs": [
+        "창 28:10-22"
+      ],
+      "summary": "도망가던 야곱이 벧엘에서 꿈을 꾸었다. 하늘과 땅을 잇는 사다리에 천사들이 오르내리는 것을 보고, 하나님이 함께하시겠다는 약속을 들었다.",
+      "people": [
+        "jacob"
+      ],
+      "turning_point": false,
+      "prev": "jacob-esau",
+      "next": "jacob-wrestling"
+    },
+    {
+      "id": "jacob-wrestling",
+      "title": "얍복 강가 씨름",
+      "era": "patriarch",
+      "date": "약 BC 1900",
+      "date_order": 14,
+      "refs": [
+        "창 32:22-32"
+      ],
+      "summary": "고향으로 돌아가던 야곱이 얍복 나루에서 한 사람과 밤새 씨름했다. 그 씨름 끝에 야곱은 '이스라엘'이라는 새 이름을 받고 축복을 받았다.",
+      "people": [
+        "jacob"
+      ],
+      "turning_point": true,
+      "prev": "jacob-ladder",
+      "next": "joseph-dreams"
+    },
+    {
+      "id": "joseph-dreams",
+      "title": "요셉의 꿈과 형들의 시기",
+      "era": "patriarch",
+      "date": "약 BC 1850",
+      "date_order": 15,
+      "refs": [
+        "창 37:1-36"
+      ],
+      "summary": "야곱의 아들 요셉은 꿈을 꾸었고, 형들은 그 꿈 때문에 요셉을 시기했다. 형들은 요셉을 애굽으로 팔아넘겼다.",
+      "people": [
+        "joseph",
+        "jacob"
+      ],
+      "turning_point": false,
+      "prev": "jacob-wrestling",
+      "next": "joseph-egypt"
+    },
+    {
+      "id": "joseph-egypt",
+      "title": "요셉, 애굽의 총리가 되다",
+      "era": "patriarch",
+      "date": "약 BC 1800",
+      "date_order": 16,
+      "refs": [
+        "창 39:1-41:57"
+      ],
+      "summary": "애굽에 팔려 간 요셉은 옥에 갇혔다가 바로의 꿈을 풀이해 총리가 되었다. 기근을 대비해 곡식을 저장했고, 그 덕분에 많은 사람이 살아남았다.",
+      "people": [
+        "joseph"
+      ],
+      "turning_point": true,
+      "prev": "joseph-dreams",
+      "next": "joseph-brothers"
+    },
+    {
+      "id": "joseph-brothers",
+      "title": "형들과의 재회",
+      "era": "patriarch",
+      "date": "약 BC 1800",
+      "date_order": 17,
+      "refs": [
+        "창 42:1-45:28"
+      ],
+      "summary": "기근 때문에 곡식을 구하러 애굽에 온 형들은 총리가 된 요셉을 알아보지 못했다. 요셉은 자신을 밝히고 형들을 용서하며, 이 모든 일이 하나님의 섭리였음을 고백했다.",
+      "people": [
+        "joseph",
+        "jacob"
+      ],
+      "turning_point": false,
+      "prev": "joseph-egypt",
+      "next": "jacob-egypt"
+    },
+    {
+      "id": "jacob-egypt",
+      "title": "야곱 가족의 애굽 이주",
+      "era": "patriarch",
+      "date": "약 BC 1800",
+      "date_order": 18,
+      "refs": [
+        "창 46:1-47:12"
+      ],
+      "summary": "요셉의 초청으로 야곱과 그 가족이 애굽으로 이주해 고센 땅에 정착했다. 이스라엘 민족의 뿌리가 애굽에 내리게 되었다.",
+      "people": [
+        "jacob",
+        "joseph"
+      ],
+      "turning_point": false,
+      "prev": "joseph-brothers",
+      "next": "moses-born"
+    },
+    {
+      "id": "moses-born",
+      "title": "모세의 탄생",
+      "era": "exodus",
+      "date": "약 BC 1526",
+      "date_order": 19,
+      "refs": [
+        "출 2:1-10"
+      ],
+      "summary": "애굽 바로가 히브리 남자아이를 죽이라고 명령한 때에 모세가 태어났다. 어머니는 모세를 갈대 상자에 넣어 나일 강에 띄웠고, 바로의 딸이 그를 건져 양자로 삼았다.",
+      "people": [
+        "moses",
+        "miriam"
+      ],
+      "turning_point": false,
+      "prev": "jacob-egypt",
+      "next": "burning-bush"
+    },
+    {
+      "id": "burning-bush",
+      "title": "떨기나무",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 20,
+      "refs": [
+        "출 3:1-4:17"
+      ],
+      "summary": "미디안에서 양을 치던 모세 앞에 불타는 떨기나무가 나타났다. 하나님이 모세에게 이스라엘 백성을 애굽에서 이끌어내라고 부르셨다.",
+      "people": [
+        "moses"
+      ],
+      "turning_point": true,
+      "prev": "moses-born",
+      "next": "plagues"
+    },
+    {
+      "id": "plagues",
+      "title": "열 가지 재앙",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 21,
+      "refs": [
+        "출 7:14-12:30"
+      ],
+      "summary": "바로가 이스라엘 백성을 보내주지 않자, 하나님이 물이 피가 되는 것부터 시작해 열 가지 재앙을 애굽에 내리셨다. 바로는 마음을 완고하게 굳혔다.",
+      "people": [
+        "moses",
+        "aaron"
+      ],
+      "turning_point": false,
+      "prev": "burning-bush",
+      "next": "passover"
+    },
+    {
+      "id": "passover",
+      "title": "유월절",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 22,
+      "refs": [
+        "출 12:1-30"
+      ],
+      "summary": "마지막 재앙의 밤, 이스라엘 백성은 양을 잡아 그 피를 문설주에 발랐다. 하나님이 그 표를 보고 그 집을 넘어가셨고, 애굽의 장자들은 죽었다. 이 밤이 유월절이 되었다.",
+      "people": [
+        "moses",
+        "aaron"
+      ],
+      "turning_point": true,
+      "prev": "plagues",
+      "next": "red-sea"
+    },
+    {
+      "id": "red-sea",
+      "title": "홍해 바다",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 23,
+      "refs": [
+        "출 14:1-31"
+      ],
+      "summary": "애굽을 탈출한 백성 앞에 홍해가 가로막히고, 뒤에서는 바로의 군대가 쫓아왔다. 하나님이 바다를 가르셔서 백성은 마른 땅으로 건넜고, 뒤따르던 애굽 군대는 물에 잠겼다.",
+      "people": [
+        "moses",
+        "miriam"
+      ],
+      "turning_point": true,
+      "prev": "passover",
+      "next": "manna"
+    },
+    {
+      "id": "manna",
+      "title": "만나와 메추라기",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 24,
+      "refs": [
+        "출 16:1-36"
+      ],
+      "summary": "광야에서 먹을 것이 떨어지자 백성이 불평했다. 하나님이 아침마다 하늘에서 만나를 내려 주셨고, 저녁에는 메추라기를 보내셨다.",
+      "people": [
+        "moses"
+      ],
+      "turning_point": false,
+      "prev": "red-sea",
+      "next": "ten-commandments"
+    },
+    {
+      "id": "ten-commandments",
+      "title": "시내산 십계명",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 25,
+      "refs": [
+        "출 19:1-20:21"
+      ],
+      "summary": "하나님이 시내산에서 모세를 통해 십계명을 주셨다. 하나님을 사랑하고 이웃을 사랑하라는 삶의 기준이 이스라엘에게 주어진 것이다.",
+      "people": [
+        "moses"
+      ],
+      "turning_point": true,
+      "prev": "manna",
+      "next": "golden-calf"
+    },
+    {
+      "id": "golden-calf",
+      "title": "금송아지",
+      "era": "exodus",
+      "date": "약 BC 1446",
+      "date_order": 26,
+      "refs": [
+        "출 32:1-35"
+      ],
+      "summary": "모세가 산에 오래 머무는 동안 백성은 금으로 송아지 우상을 만들어 섬겼다. 모세가 내려와 우상을 부수고 백성을 책망했다. 언약이 깨질 뻔한 위기였다.",
+      "people": [
+        "moses",
+        "aaron"
+      ],
+      "turning_point": true,
+      "prev": "ten-commandments",
+      "next": "tabernacle"
+    },
+    {
+      "id": "tabernacle",
+      "title": "성막 완성",
+      "era": "exodus",
+      "date": "약 BC 1445",
+      "date_order": 27,
+      "refs": [
+        "출 35:1-40:38"
+      ],
+      "summary": "하나님이 모세에게 성막을 짓는 법을 알려주셨다. 백성이 재료를 가져와 성막을 짓자, 하나님의 영광이 성막에 머물렀다.",
+      "people": [
+        "moses"
+      ],
+      "turning_point": false,
+      "prev": "golden-calf",
+      "next": "wilderness"
+    },
+    {
+      "id": "wilderness",
+      "title": "광야 40년과 정탐꾼",
+      "era": "exodus",
+      "date": "약 BC 1446–1406",
+      "date_order": 28,
+      "refs": [
+        "민 13:1-14:45"
+      ],
+      "summary": "가나안을 정탐하러 간 열 명이 두려움에 찬 보고를 하자 백성은 들어가지 않겠다고 했다. 하나님은 그 세대가 광야에서 40년을 지내게 하셨다.",
+      "people": [
+        "moses",
+        "caleb",
+        "joshua"
+      ],
+      "turning_point": false,
+      "prev": "tabernacle",
+      "next": "moses-death"
+    },
+    {
+      "id": "moses-death",
+      "title": "모세의 죽음",
+      "era": "exodus",
+      "date": "약 BC 1406",
+      "date_order": 29,
+      "refs": [
+        "신 34:1-12"
+      ],
+      "summary": "모세는 느보산에서 약속의 땅을 바라보고 죽었다. 여호수아가 그 뒤를 이어 백성을 이끌게 되었다.",
+      "people": [
+        "moses",
+        "joshua"
+      ],
+      "turning_point": true,
+      "prev": "wilderness",
+      "next": "jericho"
+    },
+    {
+      "id": "jericho",
+      "title": "여리고 함락",
+      "era": "judges",
+      "date": "약 BC 1406",
+      "date_order": 30,
+      "refs": [
+        "수 6:1-27"
+      ],
+      "summary": "여호수아가 이끄는 백성이 여리고 성을 일주일 동안 돌았다. 일곱째 날 성벽이 무너졌고, 백성은 성을 점령했다.",
+      "people": [
+        "joshua"
+      ],
+      "turning_point": true,
+      "prev": "moses-death",
+      "next": "conquest"
+    },
+    {
+      "id": "conquest",
+      "title": "가나안 정복",
+      "era": "judges",
+      "date": "약 BC 1400",
+      "date_order": 31,
+      "refs": [
+        "수 10:1-12:24"
+      ],
+      "summary": "여리고를 시작으로 백성은 가나안 땅의 성들을 하나씩 점령해 나갔다. 땅을 지파별로 나누어 정착했다.",
+      "people": [
+        "joshua",
+        "caleb"
+      ],
+      "turning_point": false,
+      "prev": "jericho",
+      "next": "deborah"
+    },
+    {
+      "id": "deborah",
+      "title": "드보라와 바락",
+      "era": "judges",
+      "date": "약 BC 1200",
+      "date_order": 32,
+      "refs": [
+        "삿 4:1-5:31"
+      ],
+      "summary": "사사 드보라가 바락과 함께 가나안의 시스라 장군을 무찔렀다. 백성은 40년간 평화를 누렸다.",
+      "people": [
+        "deborah"
+      ],
+      "turning_point": false,
+      "prev": "conquest",
+      "next": "gideon"
+    },
+    {
+      "id": "gideon",
+      "title": "기드온",
+      "era": "judges",
+      "date": "약 BC 1150",
+      "date_order": 33,
+      "refs": [
+        "삿 6:1-8:35"
+      ],
+      "summary": "하나님이 가장 작은 자라던 기드온을 불러 미디안 군대를 물리치게 하셨다. 기드온은 300명의 군사만으로 큰 승리를 거두었다.",
+      "people": [
+        "gideon"
+      ],
+      "turning_point": false,
+      "prev": "deborah",
+      "next": "samson"
+    },
+    {
+      "id": "samson",
+      "title": "삼손",
+      "era": "judges",
+      "date": "약 BC 1100",
+      "date_order": 34,
+      "refs": [
+        "삿 13:1-16:31"
+      ],
+      "summary": "힘센 사사 삼손은 블레셋 사람들과 싸웠다. 머리카락이 잘리고 눈이 뽑힌 뒤에도, 마지막에는 성전 기둥을 무너뜨리며 블레셋을 물리쳤다.",
+      "people": [
+        "samson"
+      ],
+      "turning_point": false,
+      "prev": "gideon",
+      "next": "ruth"
+    },
+    {
+      "id": "ruth",
+      "title": "룻과 보아스",
+      "era": "judges",
+      "date": "약 BC 1100",
+      "date_order": 35,
+      "refs": [
+        "룻 1:1-4:22"
+      ],
+      "summary": "모압 여인 룻은 시어머니 나오미를 따라 베들레헴으로 왔다. 밭에서 이삭을 줍던 룻은 보아스와 만나 결혼했고, 그들의 자손은 다윗으로 이어졌다.",
+      "people": [
+        "ruth",
+        "naomi",
+        "boaz"
+      ],
+      "turning_point": true,
+      "prev": "samson",
+      "next": "samuel"
+    },
+    {
+      "id": "samuel",
+      "title": "사무엘의 부름",
+      "era": "united",
+      "date": "약 BC 1100",
+      "date_order": 36,
+      "refs": [
+        "삼상 1:1-3:21"
+      ],
+      "summary": "어린 사무엘이 성전에서 자라다가 하나님의 부름을 들었다. 사무엘은 이스라엘의 마지막 사사이자 선지자가 되었다.",
+      "people": [
+        "samuel"
+      ],
+      "turning_point": true,
+      "prev": "ruth",
+      "next": "saul-king"
+    },
+    {
+      "id": "saul-king",
+      "title": "사울, 첫 왕이 되다",
+      "era": "united",
+      "date": "약 BC 1050",
+      "date_order": 37,
+      "refs": [
+        "삼상 9:1-11:15"
+      ],
+      "summary": "백성이 왕을 요구하자 사무엘이 사울에게 기름을 부어 첫 왕으로 세웠다. 사울은 처음에는 암몬을 물리치며 왕으로 자리 잡았다.",
+      "people": [
+        "saul",
+        "samuel"
+      ],
+      "turning_point": true,
+      "prev": "samuel",
+      "next": "david-anointed"
+    },
+    {
+      "id": "david-anointed",
+      "title": "다윗에게 기름 부은 사무엘",
+      "era": "united",
+      "date": "약 BC 1025",
+      "date_order": 38,
+      "refs": [
+        "삼상 16:1-13"
+      ],
+      "summary": "사울이 하나님의 말씀을 어기자, 하나님이 사무엘을 베들레헴으로 보내 막내 다윗에게 기름을 붓게 하셨다. 다윗은 아직 소년이었지만, 하나님이 택하신 왕이었다.",
+      "people": [
+        "samuel",
+        "david"
+      ],
+      "turning_point": true,
+      "prev": "saul-king",
+      "next": "david-goliath"
+    },
+    {
+      "id": "david-goliath",
+      "title": "다윗과 골리앗",
+      "era": "united",
+      "date": "약 BC 1025",
+      "date_order": 39,
+      "refs": [
+        "삼상 17:1-58"
+      ],
+      "summary": "블레셋의 거인 골리앗이 이스라엘을 조롱할 때, 소년 다윗이 물매돌 하나로 골리앗을 쓰러뜨렸다. 이스라엘은 큰 승리를 거두었다.",
+      "people": [
+        "david",
+        "saul"
+      ],
+      "turning_point": true,
+      "prev": "david-anointed",
+      "next": "david-king"
+    },
+    {
+      "id": "david-king",
+      "title": "다윗 왕위에 오르다",
+      "era": "united",
+      "date": "약 BC 1010",
+      "date_order": 40,
+      "refs": [
+        "삼하 5:1-12"
+      ],
+      "summary": "사울이 죽은 뒤 다윗은 유다의 왕이 되었고, 뒤이어 온 이스라엘의 왕이 되었다. 예루살렘을 수도로 삼았다.",
+      "people": [
+        "david"
+      ],
+      "turning_point": true,
+      "prev": "david-goliath",
+      "next": "david-covenant"
+    },
+    {
+      "id": "david-covenant",
+      "title": "다윗 언약",
+      "era": "united",
+      "date": "약 BC 1000",
+      "date_order": 41,
+      "refs": [
+        "삼하 7:1-29"
+      ],
+      "summary": "하나님이 다윗에게 그의 집과 나라를 영원히 굳게 세우겠다고 약속하셨다. 다윗의 자손을 통해 영원한 왕이 오리라는 약속이다.",
+      "people": [
+        "david",
+        "nathan"
+      ],
+      "turning_point": true,
+      "prev": "david-king",
+      "next": "bathsheba"
+    },
+    {
+      "id": "bathsheba",
+      "title": "밧세바와 나단의 책망",
+      "era": "united",
+      "date": "약 BC 990",
+      "date_order": 42,
+      "refs": [
+        "삼하 11:1-12:25"
+      ],
+      "summary": "다윗이 밧세바와 죄를 짓고 그 남편 우리야를 전쟁터에서 죽게 했다. 선지자 나단이 다윗을 찾아가 책망했고, 다윗은 회개했다.",
+      "people": [
+        "david",
+        "bathsheba",
+        "nathan"
+      ],
+      "turning_point": false,
+      "prev": "david-covenant",
+      "next": "solomon-temple"
+    },
+    {
+      "id": "solomon-temple",
+      "title": "솔로몬의 성전 건축",
+      "era": "united",
+      "date": "약 BC 966",
+      "date_order": 43,
+      "refs": [
+        "왕상 6:1-38"
+      ],
+      "summary": "다윗의 아들 솔로몬이 예루살렘에 성전을 지었다. 하나님의 임재를 상징하는 성전이 이스라엘의 중심이 되었다.",
+      "people": [
+        "solomon"
+      ],
+      "turning_point": true,
+      "prev": "bathsheba",
+      "next": "solomon-fall"
+    },
+    {
+      "id": "solomon-fall",
+      "title": "솔로몬의 타락",
+      "era": "united",
+      "date": "약 BC 950",
+      "date_order": 44,
+      "refs": [
+        "왕상 11:1-13"
+      ],
+      "summary": "솔로몬은 말년에 많은 이방 아내들을 맞아들이고 그들의 신을 섬기며 하나님에게서 마음이 떠났다. 그 결과 왕국이 갈라지게 될 것이라는 말씀이 선포되었다.",
+      "people": [
+        "solomon"
+      ],
+      "turning_point": false,
+      "prev": "solomon-temple",
+      "next": "kingdom-divided"
+    },
+    {
+      "id": "kingdom-divided",
+      "title": "왕국이 갈라지다",
+      "era": "united",
+      "date": "BC 931",
+      "date_order": 45,
+      "refs": [
+        "왕상 12:1-24"
+      ],
+      "summary": "솔로몬이 죽은 뒤, 르호보암의 무거운 짐에 반발한 열 지파가 여로보암을 왕으로 세웠다. 왕국은 북이스라엘과 남유다로 갈라졌다.",
+      "people": [
+        "rehoboam",
+        "jeroboam"
+      ],
+      "turning_point": true,
+      "prev": "solomon-fall",
+      "next": "ahab-jezebel"
+    },
+    {
+      "id": "ahab-jezebel",
+      "title": "아합과 이세벨",
+      "era": "divided",
+      "date": "약 BC 870",
+      "date_order": 46,
+      "refs": [
+        "왕상 16:29-33"
+      ],
+      "summary": "북이스라엘의 아합 왕이 시돈 공주 이세벨과 결혼하고 바알 숭배를 들여왔다. 이스라엘은 우상 숭배로 깊이 빠져들었다.",
+      "people": [
+        "ahab",
+        "jezebel"
+      ],
+      "turning_point": false,
+      "prev": "kingdom-divided",
+      "next": "elijah-carmel"
+    },
+    {
+      "id": "elijah-carmel",
+      "title": "갈멜산의 엘리야",
+      "era": "divided",
+      "date": "약 BC 860",
+      "date_order": 47,
+      "refs": [
+        "왕상 18:1-46"
+      ],
+      "summary": "선지자 엘리야가 갈멜산에서 바알의 선지자들과 대결했다. 하늘에서 불이 내려 제물을 태우자 백성은 여호와가 참 하나님이심을 고백했다.",
+      "people": [
+        "elijah",
+        "ahab"
+      ],
+      "turning_point": true,
+      "prev": "ahab-jezebel",
+      "next": "elijah-horeb"
+    },
+    {
+      "id": "elijah-horeb",
+      "title": "호렙산의 엘리야",
+      "era": "divided",
+      "date": "약 BC 860",
+      "date_order": 48,
+      "refs": [
+        "왕상 19:1-18"
+      ],
+      "summary": "이세벨의 위협에 도망친 엘리야는 호렙산에서 하나님을 만났다. 큰 바람과 지진, 불이 아닌 세미한 음성으로 하나님이 말씀하셨다.",
+      "people": [
+        "elijah",
+        "jezebel"
+      ],
+      "turning_point": false,
+      "prev": "elijah-carmel",
+      "next": "elisha"
+    },
+    {
+      "id": "elisha",
+      "title": "엘리사의 사역",
+      "era": "divided",
+      "date": "약 BC 850",
+      "date_order": 49,
+      "refs": [
+        "왕하 2:1-15"
+      ],
+      "summary": "엘리야가 하늘로 올라가기 전, 엘리사가 그 뒤를 이었다. 엘리사는 엘리야의 갑절의 능력을 받아 기적과 예언으로 섬겼다.",
+      "people": [
+        "elijah",
+        "elisha"
+      ],
+      "turning_point": false,
+      "prev": "elijah-horeb",
+      "next": "isaiah"
+    },
+    {
+      "id": "isaiah",
+      "title": "이사야의 부름",
+      "era": "divided",
+      "date": "약 BC 740",
+      "date_order": 50,
+      "refs": [
+        "사 6:1-13"
+      ],
+      "summary": "웃시야 왕이 죽던 해, 이사야는 성전에서 하나님을 뵙고 선지자로 부름을 받았다. 메시아가 오리라는 예언을 전했다.",
+      "people": [
+        "isaiah"
+      ],
+      "turning_point": true,
+      "prev": "elisha",
+      "next": "north-falls"
+    },
+    {
+      "id": "north-falls",
+      "title": "북이스라엘 멸망 (BC 722)",
+      "era": "divided",
+      "date": "BC 722",
+      "date_order": 51,
+      "refs": [
+        "왕하 17:1-23"
+      ],
+      "summary": "북이스라엘의 죄가 가득해지자 앗수르가 사마리아를 함락시켰다. 열 지파는 앗수르로 끌려가 흩어졌다.",
+      "people": [],
+      "turning_point": true,
+      "prev": "isaiah",
+      "next": "hezekiah"
+    },
+    {
+      "id": "hezekiah",
+      "title": "히스기야와 앗수르",
+      "era": "divided",
+      "date": "약 BC 701",
+      "date_order": 52,
+      "refs": [
+        "왕하 18:1-19:37"
+      ],
+      "summary": "앗수르의 산헤립이 예루살렘을 포위했을 때, 히스기야 왕이 기도했고 이사야가 구원을 예언했다. 앗수르 군대는 물러갔다.",
+      "people": [
+        "isaiah"
+      ],
+      "turning_point": false,
+      "prev": "north-falls",
+      "next": "jeremiah"
+    },
+    {
+      "id": "jeremiah",
+      "title": "예레미야의 부름과 예언",
+      "era": "divided",
+      "date": "약 BC 626",
+      "date_order": 53,
+      "refs": [
+        "렘 1:1-19"
+      ],
+      "summary": "젊은 예레미야가 선지자로 부름을 받아 예루살렘의 멸망과 새 언약을 예언했다. 그는 평생 눈물로 외쳤지만 백성은 듣지 않았다.",
+      "people": [
+        "jeremiah"
+      ],
+      "turning_point": true,
+      "prev": "hezekiah",
+      "next": "ezekiel"
+    },
+    {
+      "id": "ezekiel",
+      "title": "에스겔의 환상",
+      "era": "divided",
+      "date": "약 BC 593",
+      "date_order": 54,
+      "refs": [
+        "겔 1:1-3:27"
+      ],
+      "summary": "바벨론 포로로 끌려간 에스겔은 그발 강가에서 하나님의 영광을 보았다. 마른 뼈들의 환상을 통해 이스라엘이 다시 살아날 것을 예언했다.",
+      "people": [
+        "ezekiel"
+      ],
+      "turning_point": false,
+      "prev": "jeremiah",
+      "next": "south-falls"
+    },
+    {
+      "id": "south-falls",
+      "title": "남유다 멸망 (BC 586)",
+      "era": "divided",
+      "date": "BC 586",
+      "date_order": 55,
+      "refs": [
+        "왕하 25:1-21"
+      ],
+      "summary": "바벨론의 느부갓네살이 예루살렘을 함락시키고 성전을 불태웠다. 백성은 바벨론으로 끌려가 포로가 되었다.",
+      "people": [
+        "jeremiah"
+      ],
+      "turning_point": true,
+      "prev": "ezekiel",
+      "next": "daniel"
+    },
+    {
+      "id": "daniel",
+      "title": "다니엘과 세 친구",
+      "era": "exile",
+      "date": "약 BC 605",
+      "date_order": 56,
+      "refs": [
+        "단 1:1-21",
+        "단 6:1-28"
+      ],
+      "summary": "바벨론에 끌려간 다니엘과 세 친구는 왕의 음식과 우상 숭배를 거절하고 믿음을 지켰다. 다니엘은 사자 굴에서도 살아남았다.",
+      "people": [
+        "daniel"
+      ],
+      "turning_point": false,
+      "prev": "south-falls",
+      "next": "esther"
+    },
+    {
+      "id": "esther",
+      "title": "에스더, 왕비가 되다",
+      "era": "exile",
+      "date": "약 BC 480",
+      "date_order": 57,
+      "refs": [
+        "에 2:1-4:17"
+      ],
+      "summary": "포로로 살던 유다 여인 에스더가 페르시아의 왕비가 되었다. 유다인을 멸절하려는 하만의 계략 앞에서, 에스더는 목숨을 걸고 왕 앞에 나아갔다.",
+      "people": [
+        "esther",
+        "mordecai"
+      ],
+      "turning_point": true,
+      "prev": "daniel",
+      "next": "return"
+    },
+    {
+      "id": "return",
+      "title": "포로 귀환 (BC 538)",
+      "era": "exile",
+      "date": "BC 538",
+      "date_order": 58,
+      "refs": [
+        "스 1:1-11"
+      ],
+      "summary": "페르시아의 고레스 왕이 포로 귀환을 허락하자, 스룹바벨을 중심으로 한 백성이 예루살렘으로 돌아왔다.",
+      "people": [
+        "zerubbabel"
+      ],
+      "turning_point": true,
+      "prev": "esther",
+      "next": "temple-rebuilt"
+    },
+    {
+      "id": "temple-rebuilt",
+      "title": "성전 재건",
+      "era": "exile",
+      "date": "약 BC 520",
+      "date_order": 59,
+      "refs": [
+        "스 3:1-6:22"
+      ],
+      "summary": "귀환한 백성은 스룹바벨의 지도 아래 성전을 다시 지었다. 오랜 중단 끝에 성전이 완성되었다.",
+      "people": [
+        "zerubbabel"
+      ],
+      "turning_point": true,
+      "prev": "return",
+      "next": "ezra"
+    },
+    {
+      "id": "ezra",
+      "title": "에스라의 개혁",
+      "era": "exile",
+      "date": "약 BC 458",
+      "date_order": 60,
+      "refs": [
+        "스 7:1-10:44"
+      ],
+      "summary": "학자 에스라가 예루살렘으로 와서 율법을 가르치고, 백성이 하나님의 말씀으로 돌아오도록 개혁을 이끌었다.",
+      "people": [
+        "ezra"
+      ],
+      "turning_point": true,
+      "prev": "temple-rebuilt",
+      "next": "nehemiah"
+    },
+    {
+      "id": "nehemiah",
+      "title": "느헤미야, 성벽 재건",
+      "era": "exile",
+      "date": "BC 445",
+      "date_order": 61,
+      "refs": [
+        "느 1:1-6:19"
+      ],
+      "summary": "왕의 술 관원이던 느헤미야가 예루살렘 성벽이 무너졌다는 소식을 듣고 돌아왔다. 반대와 방해 속에서도 52일 만에 성벽을 재건했다.",
+      "people": [
+        "nehemiah"
+      ],
+      "turning_point": true,
+      "prev": "ezra",
+      "next": "malachi"
+    },
+    {
+      "id": "malachi",
+      "title": "말라기의 마지막 예언",
+      "era": "exile",
+      "date": "약 BC 430",
+      "date_order": 62,
+      "refs": [
+        "말 1:1-4:6"
+      ],
+      "summary": "말라기는 구약의 마지막 선지자로, 메시아의 길을 준비할 사자가 오리라고 예언했다. 구약은 그 약속을 남긴 채 마무리된다.",
+      "people": [
+        "malachi"
+      ],
+      "turning_point": true,
+      "prev": "nehemiah",
+      "next": null
+    }
+  ],
+  "people": [
+    {
+      "id": "adam",
+      "name": "아담",
+      "role": "첫 사람",
+      "era": "creation",
+      "summary": "하나님이 흙으로 지으신 첫 사람. 에덴 동산에서 살다가 선악과를 먹고 동산에서 쫓겨났다.",
+      "turning_point": "선악과를 먹어 죄가 세상에 들어오게 됨",
+      "key_events": [
+        "creation",
+        "garden",
+        "fall"
+      ]
+    },
+    {
+      "id": "eve",
+      "name": "하와",
+      "role": "첫 여자",
+      "era": "creation",
+      "summary": "아담의 갈빗대로 만들어진 첫 여자. 뱀의 꾐에 빠져 선악과를 먼저 먹었다.",
+      "turning_point": "뱀의 말에 속아 선악과를 먹음",
+      "key_events": [
+        "garden",
+        "fall",
+        "cain-abel"
+      ]
+    },
+    {
+      "id": "cain",
+      "name": "가인",
+      "role": "아담의 장남, 농부",
+      "era": "creation",
+      "summary": "아담의 맏아들. 동생 아벨을 시기해 죽인 인류 최초의 살인자.",
+      "turning_point": "동생 아벨을 죽인 뒤 땅에서 떠돌게 됨",
+      "key_events": [
+        "cain-abel"
+      ]
+    },
+    {
+      "id": "abel",
+      "name": "아벨",
+      "role": "아담의 차남, 목자",
+      "era": "creation",
+      "summary": "아담의 둘째 아들. 하나님께 드린 제사가 받아들여졌고, 형 가인에게 죽임을 당했다.",
+      "turning_point": "형에게 죽임을 당함",
+      "key_events": [
+        "cain-abel"
+      ]
+    },
+    {
+      "id": "noah",
+      "name": "노아",
+      "role": "홍수 때 방주를 지은 의인",
+      "era": "creation",
+      "summary": "사람들의 악이 가득하던 시대에 하나님 앞에서 의롭다고 여겨진 사람. 방주를 지어 가족과 동물을 구했다.",
+      "turning_point": "방주를 지어 홍수에서 살아남음",
+      "key_events": [
+        "noah"
+      ]
+    },
+    {
+      "id": "abraham",
+      "name": "아브라함",
+      "role": "믿음의 조상",
+      "era": "patriarch",
+      "summary": "하나님의 부름을 받고 고향을 떠나 가나안으로 간 사람. 큰 민족의 아버지가 되겠다는 약속을 받았다.",
+      "turning_point": "하나님의 부름을 받고 가나안으로 떠남",
+      "key_events": [
+        "abraham-called",
+        "abraham-covenant",
+        "sodom",
+        "isaac-born",
+        "isaac-sacrifice"
+      ]
+    },
+    {
+      "id": "sarah",
+      "name": "사라",
+      "role": "아브라함의 아내",
+      "era": "patriarch",
+      "summary": "아브라함과 함께 고향을 떠난 아내. 아흔 살에 아들 이삭을 낳아 약속이 이루어지는 것을 보았다.",
+      "turning_point": "아흔 살에 약속의 아들 이삭을 낳음",
+      "key_events": [
+        "abraham-called",
+        "isaac-born"
+      ]
+    },
+    {
+      "id": "isaac",
+      "name": "이삭",
+      "role": "약속의 아들",
+      "era": "patriarch",
+      "summary": "아브라함과 사라의 아들. 아버지에게 바쳐질 뻔했지만 살아남았고, 야곱과 에서의 아버지가 되었다.",
+      "turning_point": "번제로 바쳐질 번에 하나님이 대신 준비하심",
+      "key_events": [
+        "isaac-born",
+        "isaac-sacrifice",
+        "jacob-esau"
+      ]
+    },
+    {
+      "id": "rebekah",
+      "name": "리브가",
+      "role": "이삭의 아내",
+      "era": "patriarch",
+      "summary": "이삭의 아내이자 야곱과 에서의 어머니. 야곱이 축복을 받도록 도왔다.",
+      "turning_point": "야곱이 아버지의 축복을 받도록 이끔",
+      "key_events": [
+        "jacob-esau"
+      ]
+    },
+    {
+      "id": "jacob",
+      "name": "야곱",
+      "role": "이스라엘의 조상",
+      "era": "patriarch",
+      "summary": "이삭의 둘째 아들. 형의 축복을 가로챈 뒤 도망갔다가, 얍복 강가에서 '이스라엘'이라는 이름을 받았다.",
+      "turning_point": "얍복 강가에서 이스라엘이라는 이름을 받음",
+      "key_events": [
+        "jacob-esau",
+        "jacob-ladder",
+        "jacob-wrestling",
+        "joseph-dreams",
+        "jacob-egypt"
+      ]
+    },
+    {
+      "id": "esau",
+      "name": "에서",
+      "role": "야곱의 쌍둥이 형",
+      "era": "patriarch",
+      "summary": "이삭의 맏아들. 장자권과 축복을 동생에게 빼앗겼지만, 뒤에 야곱과 화해했다.",
+      "turning_point": "동생에게 축복을 빼앗겼다가 뒤에 화해함",
+      "key_events": [
+        "jacob-esau",
+        "jacob-wrestling"
+      ]
+    },
+    {
+      "id": "joseph",
+      "name": "요셉",
+      "role": "애굽의 총리",
+      "era": "patriarch",
+      "summary": "야곱의 아들. 형들에게 팔려 애굽으로 갔지만, 꿈을 풀이해 총리가 되어 기근에서 가족을 구했다.",
+      "turning_point": "애굽의 총리가 되어 기근에서 가족을 구함",
+      "key_events": [
+        "joseph-dreams",
+        "joseph-egypt",
+        "joseph-brothers",
+        "jacob-egypt"
+      ]
+    },
+    {
+      "id": "moses",
+      "name": "모세",
+      "role": "이스라엘을 이끈 지도자",
+      "era": "exodus",
+      "summary": "애굽에서 이스라엘 백성을 이끌어낸 지도자. 십계명을 받고 광야 40년을 인도했다.",
+      "turning_point": "홍해를 가르고 십계명을 받음",
+      "key_events": [
+        "moses-born",
+        "burning-bush",
+        "plagues",
+        "passover",
+        "red-sea",
+        "ten-commandments",
+        "golden-calf",
+        "wilderness",
+        "moses-death"
+      ]
+    },
+    {
+      "id": "aaron",
+      "name": "아론",
+      "role": "첫 대제사장, 모세의 형",
+      "era": "exodus",
+      "summary": "모세의 형이자 대변인. 첫 대제사장이 되었으나 금송아지 일에 연루되기도 했다.",
+      "turning_point": "첫 대제사장이 됨",
+      "key_events": [
+        "moses-born",
+        "plagues",
+        "golden-calf"
+      ]
+    },
+    {
+      "id": "miriam",
+      "name": "미리암",
+      "role": "모세의 누나, 선지자",
+      "era": "exodus",
+      "summary": "모세와 아론의 누나. 홍해를 건넌 뒤 노래로 하나님을 찬양한 선지자.",
+      "turning_point": "홍해를 건넌 뒤 찬양의 노래를 부름",
+      "key_events": [
+        "moses-born",
+        "red-sea"
+      ]
+    },
+    {
+      "id": "joshua",
+      "name": "여호수아",
+      "role": "모세의 후계자",
+      "era": "judges",
+      "summary": "모세의 뒤를 이어 이스라엘을 가나안으로 이끈 지도자. 여리고를 함락시키고 땅을 정복했다.",
+      "turning_point": "여리고를 함락시켜 가나안 정복을 이끔",
+      "key_events": [
+        "wilderness",
+        "moses-death",
+        "jericho",
+        "conquest"
+      ]
+    },
+    {
+      "id": "caleb",
+      "name": "갈렙",
+      "role": "믿음의 정탐꾼",
+      "era": "judges",
+      "summary": "가나안을 정탐하고 믿음의 보고를 한 정탐꾼. 85세에도 헤브론을 차지했다.",
+      "turning_point": "두려움 없이 가나안 정복을 믿고 보고함",
+      "key_events": [
+        "wilderness",
+        "conquest"
+      ]
+    },
+    {
+      "id": "deborah",
+      "name": "드보라",
+      "role": "여선지자, 사사",
+      "era": "judges",
+      "summary": "이스라엘의 여선지자이자 사사. 바락과 함께 가나안 군대를 물리쳤다.",
+      "turning_point": "바락과 함께 시스라를 물리침",
+      "key_events": [
+        "deborah"
+      ]
+    },
+    {
+      "id": "gideon",
+      "name": "기드온",
+      "role": "미디안을 물리친 사사",
+      "era": "judges",
+      "summary": "가장 작은 자라던 사람이었지만 하나님이 부르셔서 300명으로 미디안 대군을 물리쳤다.",
+      "turning_point": "300명으로 미디안 대군을 물리침",
+      "key_events": [
+        "gideon"
+      ]
+    },
+    {
+      "id": "samson",
+      "name": "삼손",
+      "role": "힘센 사사",
+      "era": "judges",
+      "summary": "태어날 때부터 나실인으로 구별된 사사. 큰 힘으로 블레셋과 싸웠지만 들릴라에게 속아 힘을 잃었다.",
+      "turning_point": "마지막에 성전 기둥을 무너뜨려 블레셋을 물리침",
+      "key_events": [
+        "samson"
+      ]
+    },
+    {
+      "id": "ruth",
+      "name": "룻",
+      "role": "모압 여인, 다윗의 조상",
+      "era": "judges",
+      "summary": "모압 출신이지만 시어머니 나오미를 따라 베들레헴으로 온 여인. 보아스와 결혼해 다윗의 조상이 되었다.",
+      "turning_point": "나오미를 따라 베들레헴으로 와 보아스와 결혼함",
+      "key_events": [
+        "ruth"
+      ]
+    },
+    {
+      "id": "naomi",
+      "name": "나오미",
+      "role": "룻의 시어머니",
+      "era": "judges",
+      "summary": "남편과 두 아들을 잃고 베들레헴으로 돌아온 여인. 며느리 룻과 함께 하나님의 섭리 속에 들어갔다.",
+      "turning_point": "며느리 룻과 함께 베들레헴으로 돌아옴",
+      "key_events": [
+        "ruth"
+      ]
+    },
+    {
+      "id": "boaz",
+      "name": "보아스",
+      "role": "베들레헴의 부자, 룻의 남편",
+      "era": "judges",
+      "summary": "베들레헴의 기업 무를 자. 룻을 맞아들여 다윗의 조상이 되었다.",
+      "turning_point": "룻을 맞아들여 다윗의 가문을 잇게 함",
+      "key_events": [
+        "ruth"
+      ]
+    },
+    {
+      "id": "samuel",
+      "name": "사무엘",
+      "role": "마지막 사사이자 선지자",
+      "era": "united",
+      "summary": "어린 시절 성전에서 하나님의 부름을 받은 선지자. 사울과 다윗에게 기름을 부어 왕을 세웠다.",
+      "turning_point": "사울과 다윗에게 기름을 부어 왕을 세움",
+      "key_events": [
+        "samuel",
+        "saul-king",
+        "david-anointed"
+      ]
+    },
+    {
+      "id": "saul",
+      "name": "사울",
+      "role": "이스라엘의 첫 왕",
+      "era": "united",
+      "summary": "이스라엘의 첫 왕. 처음에는 겸손했으나 하나님의 말씀을 어기고 버림받았다.",
+      "turning_point": "첫 왕이 되었으나 불순종으로 버림받음",
+      "key_events": [
+        "saul-king",
+        "david-goliath"
+      ]
+    },
+    {
+      "id": "david",
+      "name": "다윗",
+      "role": "이스라엘의 위대한 왕",
+      "era": "united",
+      "summary": "베들레헴의 목동 출신으로 골리앗을 물리치고 왕이 되었다. 하나님과 언약을 맺은 왕이자 시편의 시인.",
+      "turning_point": "골리앗을 물리치고 왕이 되어 다윗 언약을 받음",
+      "key_events": [
+        "david-anointed",
+        "david-goliath",
+        "david-king",
+        "david-covenant",
+        "bathsheba"
+      ]
+    },
+    {
+      "id": "solomon",
+      "name": "솔로몬",
+      "role": "지혜의 왕, 성전 건축자",
+      "era": "united",
+      "summary": "다윗의 아들. 지혜로 유명했고 예루살렘 성전을 지었다. 말년에는 우상에 빠져 왕국이 갈라지는 씨앗이 되었다.",
+      "turning_point": "성전을 지었으나 말년에 우상에 빠짐",
+      "key_events": [
+        "solomon-temple",
+        "solomon-fall"
+      ]
+    },
+    {
+      "id": "rehoboam",
+      "name": "르호보암",
+      "role": "남유다의 첫 왕",
+      "era": "united",
+      "summary": "솔로몬의 아들. 무거운 짐을 지우려다 열 지파의 반발을 사고 왕국이 갈라졌다.",
+      "turning_point": "무거운 짐을 지워 왕국이 갈라지게 됨",
+      "key_events": [
+        "kingdom-divided"
+      ]
+    },
+    {
+      "id": "jeroboam",
+      "name": "여로보암",
+      "role": "북이스라엘의 첫 왕",
+      "era": "united",
+      "summary": "솔로몬의 신하 출신으로 열 지파의 왕이 되었다. 금송아지 우상을 세워 북이스라엘을 우상 숭배로 이끌었다.",
+      "turning_point": "열 지파의 왕이 되어 금송아지를 세움",
+      "key_events": [
+        "kingdom-divided"
+      ]
+    },
+    {
+      "id": "ahab",
+      "name": "아합",
+      "role": "북이스라엘의 왕",
+      "era": "divided",
+      "summary": "북이스라엘의 왕. 이세벨과 결혼해 바알 숭배를 들여왔고 엘리야와 대립했다.",
+      "turning_point": "이세벨과 결혼해 바알 숭배를 들여옴",
+      "key_events": [
+        "ahab-jezebel",
+        "elijah-carmel"
+      ]
+    },
+    {
+      "id": "jezebel",
+      "name": "이세벨",
+      "role": "아합의 아내, 바알 숭배자",
+      "era": "divided",
+      "summary": "시돈 공주이자 아합의 아내. 바알 숭배를 퍼뜨리고 엘리야를 죽이려 했다.",
+      "turning_point": "바알 숭배를 퍼뜨리고 엘리야를 박해함",
+      "key_events": [
+        "ahab-jezebel",
+        "elijah-horeb"
+      ]
+    },
+    {
+      "id": "elijah",
+      "name": "엘리야",
+      "role": "갈멜산의 선지자",
+      "era": "divided",
+      "summary": "북이스라엘의 선지자. 갈멜산에서 바알 선지자들과 대결해 하나님의 능력을 보였다.",
+      "turning_point": "갈멜산에서 바알과 대결해 승리함",
+      "key_events": [
+        "elijah-carmel",
+        "elijah-horeb",
+        "elisha"
+      ]
+    },
+    {
+      "id": "elisha",
+      "name": "엘리사",
+      "role": "엘리야의 후계자",
+      "era": "divided",
+      "summary": "엘리야의 뒤를 이은 선지자. 갑절의 능력을 받아 기적을 행했다.",
+      "turning_point": "엘리야의 뒤를 이어 선지자가 됨",
+      "key_events": [
+        "elisha"
+      ]
+    },
+    {
+      "id": "isaiah",
+      "name": "이사야",
+      "role": "메시아를 예언한 선지자",
+      "era": "divided",
+      "summary": "남유다의 선지자. 성전에서 부름을 받아 메시아가 오리라는 예언을 전했다.",
+      "turning_point": "메시아의 오심을 예언함",
+      "key_events": [
+        "isaiah",
+        "hezekiah"
+      ]
+    },
+    {
+      "id": "jeremiah",
+      "name": "예레미야",
+      "role": "눈물의 선지자",
+      "era": "divided",
+      "summary": "예루살렘 멸망을 예언한 선지자. 새 언약의 약속도 전했다.",
+      "turning_point": "예루살렘 멸망과 새 언약을 예언함",
+      "key_events": [
+        "jeremiah",
+        "south-falls"
+      ]
+    },
+    {
+      "id": "ezekiel",
+      "name": "에스겔",
+      "role": "포로 시대의 선지자",
+      "era": "divided",
+      "summary": "바벨론 포로로 끌려간 선지자. 마른 뼈 환상을 통해 이스라엘이 다시 살아날 것을 예언했다.",
+      "turning_point": "마른 뼈 환상으로 회복을 예언함",
+      "key_events": [
+        "ezekiel"
+      ]
+    },
+    {
+      "id": "daniel",
+      "name": "다니엘",
+      "role": "바벨론의 총리, 선지자",
+      "era": "exile",
+      "summary": "바벨론에 끌려간 유다 청년. 왕의 음식과 우상을 거절하고 믿음을 지켜 총리가 되었다.",
+      "turning_point": "사자 굴에서도 살아남아 믿음을 지킴",
+      "key_events": [
+        "daniel"
+      ]
+    },
+    {
+      "id": "esther",
+      "name": "에스더",
+      "role": "페르시아의 유다 왕비",
+      "era": "exile",
+      "summary": "포로로 살던 유다 여인으로 페르시아의 왕비가 되었다. 목숨을 걸고 유다인을 구했다.",
+      "turning_point": "목숨을 걸고 왕 앞에 나아가 유다인을 구함",
+      "key_events": [
+        "esther"
+      ]
+    },
+    {
+      "id": "mordecai",
+      "name": "모르드개",
+      "role": "에스더의 양부",
+      "era": "exile",
+      "summary": "에스더를 기른 양부이자 유다 지도자. 하만의 음모를 밝혀내 유다인을 구하는 데 힘을 보탰다.",
+      "turning_point": "하만의 음모를 밝혀내 유다인을 구함",
+      "key_events": [
+        "esther"
+      ]
+    },
+    {
+      "id": "zerubbabel",
+      "name": "스룹바벨",
+      "role": "귀환 지도자",
+      "era": "exile",
+      "summary": "포로 귀환을 이끈 다윗의 후손. 성전 재건의 기초를 놓았다.",
+      "turning_point": "포로 귀환을 이끌고 성전 재건을 시작함",
+      "key_events": [
+        "return",
+        "temple-rebuilt"
+      ]
+    },
+    {
+      "id": "ezra",
+      "name": "에스라",
+      "role": "율법 학자, 개혁자",
+      "era": "exile",
+      "summary": "바벨론에서 돌아온 율법 학자. 백성에게 율법을 가르치고 개혁을 이끌었다.",
+      "turning_point": "백성에게 율법을 가르쳐 개혁을 이끔",
+      "key_events": [
+        "ezra"
+      ]
+    },
+    {
+      "id": "nehemiah",
+      "name": "느헤미야",
+      "role": "성벽 재건자",
+      "era": "exile",
+      "summary": "페르시아 왕의 술 관원이던 사람이 예루살렘으로 돌아와 성벽을 재건했다.",
+      "turning_point": "52일 만에 예루살렘 성벽을 재건함",
+      "key_events": [
+        "nehemiah"
+      ]
+    },
+    {
+      "id": "malachi",
+      "name": "말라기",
+      "role": "구약의 마지막 선지자",
+      "era": "exile",
+      "summary": "구약의 마지막 선지자. 메시아의 길을 준비할 사자가 오리라고 예언했다.",
+      "turning_point": "메시아의 길을 준비할 사자를 예언함",
+      "key_events": [
+        "malachi"
+      ]
+    },
+    {
+      "id": "nathan",
+      "name": "나단",
+      "role": "다윗 시대의 선지자",
+      "era": "united",
+      "summary": "다윗에게 언약을 전하고, 밧세바 사건 뒤에 다윗을 책망한 선지자.",
+      "turning_point": "다윗을 책망해 회개로 이끔",
+      "key_events": [
+        "david-covenant",
+        "bathsheba"
+      ]
+    },
+    {
+      "id": "bathsheba",
+      "name": "밧세바",
+      "role": "다윗의 아내, 솔로몬의 어머니",
+      "era": "united",
+      "summary": "다윗과 죄를 지은 뒤 다윗의 아내가 되고 솔로몬의 어머니가 되었다.",
+      "turning_point": "솔로몬의 어머니가 되어 왕위를 잇게 함",
+      "key_events": [
+        "bathsheba"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "adam",
+      "to": "eve",
+      "type": "부부",
+      "event": "creation",
+      "note": "하나님이 짝지어 주신 첫 부부"
+    },
+    {
+      "from": "adam",
+      "to": "cain",
+      "type": "가족",
+      "event": "cain-abel",
+      "note": "장남 가인을 둔 아버지"
+    },
+    {
+      "from": "adam",
+      "to": "abel",
+      "type": "가족",
+      "event": "cain-abel",
+      "note": "차남 아벨의 아버지"
+    },
+    {
+      "from": "eve",
+      "to": "cain",
+      "type": "가족",
+      "event": "cain-abel",
+      "note": "장남 가인의 어머니"
+    },
+    {
+      "from": "eve",
+      "to": "abel",
+      "type": "가족",
+      "event": "cain-abel",
+      "note": "차남 아벨의 어머니"
+    },
+    {
+      "from": "cain",
+      "to": "abel",
+      "type": "남매",
+      "event": "cain-abel",
+      "note": "형 가인이 동생 아벨을 시기해 죽임"
+    },
+    {
+      "from": "abraham",
+      "to": "sarah",
+      "type": "부부",
+      "event": "abraham-called",
+      "note": "함께 고향을 떠난 부부"
+    },
+    {
+      "from": "abraham",
+      "to": "isaac",
+      "type": "가족",
+      "event": "isaac-born",
+      "note": "늙은 나이에 얻은 약속의 아들"
+    },
+    {
+      "from": "sarah",
+      "to": "isaac",
+      "type": "가족",
+      "event": "isaac-born",
+      "note": "아흔 살에 낳은 아들"
+    },
+    {
+      "from": "isaac",
+      "to": "rebekah",
+      "type": "부부",
+      "event": "jacob-esau",
+      "note": "야곱과 에서의 부모"
+    },
+    {
+      "from": "isaac",
+      "to": "jacob",
+      "type": "가족",
+      "event": "jacob-esau",
+      "note": "둘째 아들 야곱"
+    },
+    {
+      "from": "isaac",
+      "to": "esau",
+      "type": "가족",
+      "event": "jacob-esau",
+      "note": "맏아들 에서"
+    },
+    {
+      "from": "rebekah",
+      "to": "jacob",
+      "type": "가족",
+      "event": "jacob-esau",
+      "note": "야곱이 축복을 받도록 도운 어머니"
+    },
+    {
+      "from": "rebekah",
+      "to": "esau",
+      "type": "가족",
+      "event": "jacob-esau",
+      "note": "맏아들 에서를 아낀 어머니"
+    },
+    {
+      "from": "jacob",
+      "to": "esau",
+      "type": "남매",
+      "event": "jacob-esau",
+      "note": "장자권과 축복을 두고 다툰 쌍둥이 형제"
+    },
+    {
+      "from": "jacob",
+      "to": "esau",
+      "type": "회복",
+      "event": "jacob-wrestling",
+      "note": "얍복 강가에서 돌아온 뒤 형과 화해함"
+    },
+    {
+      "from": "jacob",
+      "to": "joseph",
+      "type": "가족",
+      "event": "joseph-dreams",
+      "note": "가장 아끼던 아들 요셉"
+    },
+    {
+      "from": "moses",
+      "to": "aaron",
+      "type": "남매",
+      "event": "moses-born",
+      "note": "형 아론과 동생 모세"
+    },
+    {
+      "from": "moses",
+      "to": "miriam",
+      "type": "남매",
+      "event": "moses-born",
+      "note": "누나 미리암과 동생 모세"
+    },
+    {
+      "from": "aaron",
+      "to": "miriam",
+      "type": "남매",
+      "event": "moses-born",
+      "note": "오빠 아론과 여동생 미리암"
+    },
+    {
+      "from": "moses",
+      "to": "aaron",
+      "type": "갈등",
+      "event": "golden-calf",
+      "note": "금송아지 일로 모세가 아론을 책망함"
+    },
+    {
+      "from": "moses",
+      "to": "joshua",
+      "type": "스승-제자",
+      "event": "moses-death",
+      "note": "모세의 뒤를 이어 백성을 이끈 제자"
+    },
+    {
+      "from": "moses",
+      "to": "caleb",
+      "type": "동역/협력",
+      "event": "wilderness",
+      "note": "가나안 정복을 믿고 보고한 동역자"
+    },
+    {
+      "from": "joshua",
+      "to": "caleb",
+      "type": "동역/협력",
+      "event": "conquest",
+      "note": "함께 가나안을 정복한 동역자"
+    },
+    {
+      "from": "ruth",
+      "to": "naomi",
+      "type": "가족",
+      "event": "ruth",
+      "note": "시어머니와 며느리"
+    },
+    {
+      "from": "ruth",
+      "to": "boaz",
+      "type": "부부",
+      "event": "ruth",
+      "note": "보아스가 룻을 아내로 맞아들임"
+    },
+    {
+      "from": "naomi",
+      "to": "boaz",
+      "type": "가족",
+      "event": "ruth",
+      "note": "기업 무를 자로 연결된 친척"
+    },
+    {
+      "from": "samuel",
+      "to": "saul",
+      "type": "스승-제자",
+      "event": "saul-king",
+      "note": "사무엘이 사울에게 기름을 부어 왕으로 세움"
+    },
+    {
+      "from": "samuel",
+      "to": "david",
+      "type": "스승-제자",
+      "event": "david-anointed",
+      "note": "사무엘이 다윗에게 기름을 부음"
+    },
+    {
+      "from": "saul",
+      "to": "david",
+      "type": "갈등",
+      "event": "david-goliath",
+      "note": "사울이 다윗을 시기해 죽이려 함"
+    },
+    {
+      "from": "david",
+      "to": "nathan",
+      "type": "갈등",
+      "event": "bathsheba",
+      "note": "나단이 밧세바 사건으로 다윗을 책망함"
+    },
+    {
+      "from": "david",
+      "to": "nathan",
+      "type": "회복",
+      "event": "bathsheba",
+      "note": "책망을 듣고 다윗이 회개함"
+    },
+    {
+      "from": "david",
+      "to": "bathsheba",
+      "type": "부부",
+      "event": "bathsheba",
+      "note": "밧세바가 다윗의 아내가 됨"
+    },
+    {
+      "from": "david",
+      "to": "solomon",
+      "type": "가족",
+      "event": "solomon-temple",
+      "note": "아버지 다윗과 아들 솔로몬"
+    },
+    {
+      "from": "nathan",
+      "to": "solomon",
+      "type": "동역/협력",
+      "event": "solomon-temple",
+      "note": "나단이 솔로몬의 즉위를 도움"
+    },
+    {
+      "from": "solomon",
+      "to": "rehoboam",
+      "type": "가족",
+      "event": "kingdom-divided",
+      "note": "아버지 솔로몬과 아들 르호보암"
+    },
+    {
+      "from": "rehoboam",
+      "to": "jeroboam",
+      "type": "갈등",
+      "event": "kingdom-divided",
+      "note": "르호보암의 무거운 짐에 여로보암이 반발해 왕국이 갈라짐"
+    },
+    {
+      "from": "ahab",
+      "to": "jezebel",
+      "type": "부부",
+      "event": "ahab-jezebel",
+      "note": "바알 숭배를 함께 들여온 부부"
+    },
+    {
+      "from": "ahab",
+      "to": "elijah",
+      "type": "갈등",
+      "event": "elijah-carmel",
+      "note": "갈멜산에서 대결한 왕과 선지자"
+    },
+    {
+      "from": "jezebel",
+      "to": "elijah",
+      "type": "박해",
+      "event": "elijah-horeb",
+      "note": "이세벨이 엘리야를 죽이려 해 도망침"
+    },
+    {
+      "from": "elijah",
+      "to": "elisha",
+      "type": "스승-제자",
+      "event": "elisha",
+      "note": "엘리야의 뒤를 이은 제자"
+    },
+    {
+      "from": "esther",
+      "to": "mordecai",
+      "type": "가족",
+      "event": "esther",
+      "note": "모르드개가 에스더를 딸처럼 기름"
+    },
+    {
+      "from": "zerubbabel",
+      "to": "david",
+      "type": "가족",
+      "event": "return",
+      "note": "다윗의 후손으로 귀환을 이끈 지도자"
+    },
+    {
+      "from": "ruth",
+      "to": "david",
+      "type": "가족",
+      "event": "ruth",
+      "note": "다윗의 증조할머니로, 다윗 가문의 뿌리"
+    },
+    {
+      "from": "ezra",
+      "to": "nehemiah",
+      "type": "동역/협력",
+      "event": "nehemiah",
+      "note": "함께 예루살렘 회복을 이끈 개혁자들"
+    },
+    {
+      "from": "daniel",
+      "to": "ezekiel",
+      "type": "동역/협력",
+      "event": "daniel",
+      "note": "같은 포로 시대 바벨론에서 활동한 선지자들"
+    }
+  ]
+}

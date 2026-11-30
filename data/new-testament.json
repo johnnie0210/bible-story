@@ -1,0 +1,2023 @@
+{
+  "version": 1,
+  "scope": "new_testament",
+  "eras": [
+    {
+      "id": "birth",
+      "name": "탄생과 준비",
+      "range": "약 BC 4 – AD 26",
+      "summary": "예수가 태어나기 전, 세례 요한의 탄생부터 예수의 세례 직전까지. 하나님의 약속이 어떻게 준비되어 왔는지를 보여주는 시작 구간이다."
+    },
+    {
+      "id": "galilee",
+      "name": "갈릴리 사역",
+      "range": "AD 27–29",
+      "summary": "예수가 갈릴리에서 제자들을 부르고, 기적을 행하고, 하나님의 나라를 가르친 시기. 예수라는 인물이 누구인지 드러나는 구간이다."
+    },
+    {
+      "id": "jerusalem",
+      "name": "예루살렘을 향하여",
+      "range": "AD 29–30",
+      "summary": "예수가 예루살렘에 들어가 십자가에 달리고 부활하기까지, 이야기가 가장 크게 꺾이는 구간이다."
+    },
+    {
+      "id": "church",
+      "name": "초대교회 탄생",
+      "range": "AD 30–35",
+      "summary": "성령이 내려 교회가 태어나고, 복음이 예루살렘을 넘어 퍼지기 시작한 시기이다."
+    },
+    {
+      "id": "mission",
+      "name": "이방으로 퍼지다",
+      "range": "AD 35–60",
+      "summary": "바울을 중심으로 복음이 유대인을 넘어 이방 세계로, 안디옥에서 로마까지 퍼져 나간 시기이다."
+    },
+    {
+      "id": "rome",
+      "name": "로마와 그 이후",
+      "range": "AD 60–100",
+      "summary": "바울이 로마에 도착하고, 예루살렘이 무너지고, 요한이 계시록을 기록하며 신약의 이야기가 마무리되는 시기이다."
+    }
+  ],
+  "events": [
+    {
+      "id": "angel-mary",
+      "title": "마리아에게 찾아온 천사",
+      "era": "birth",
+      "date": "약 BC 5",
+      "date_order": 1,
+      "refs": [
+        "눅 1:26-38"
+      ],
+      "summary": "천사 가브리엘이 나사렛의 마리아를 찾아와, 마리아가 하나님의 아들을 낳게 될 거라고 전했다. 마리아는 말씀대로 이루어지기를 바란다고 답하며 그 말을 받아들였다.",
+      "people": [
+        "mary"
+      ],
+      "turning_point": true,
+      "prev": null,
+      "next": "john-birth"
+    },
+    {
+      "id": "john-birth",
+      "title": "세례 요한의 탄생",
+      "era": "birth",
+      "date": "약 BC 5",
+      "date_order": 2,
+      "refs": [
+        "눅 1:5-25",
+        "눅 1:57-80"
+      ],
+      "summary": "제사장 사가랴와 엘리사벳 부부에게 아들이 태어났다. 이름은 요한으로, 그는 자라서 광야에서 메시아의 길을 준비하는 선지자가 되었다.",
+      "people": [
+        "john-baptist"
+      ],
+      "turning_point": false,
+      "prev": "angel-mary",
+      "next": "jesus-birth"
+    },
+    {
+      "id": "jesus-birth",
+      "title": "예수 탄생",
+      "era": "birth",
+      "date": "약 BC 4",
+      "date_order": 3,
+      "refs": [
+        "마 1:18-25",
+        "눅 2:1-20"
+      ],
+      "summary": "예수가 베들레헴에서 태어났다. 목자들이 아기 예수를 찾아와 경배했고, 하나님은 오래전부터 약속하신 구원자를 이 땅에 보내셨다.",
+      "people": [
+        "jesus",
+        "mary",
+        "joseph"
+      ],
+      "turning_point": true,
+      "prev": "john-birth",
+      "next": "magi"
+    },
+    {
+      "id": "magi",
+      "title": "동방 박사들의 방문",
+      "era": "birth",
+      "date": "약 BC 4",
+      "date_order": 4,
+      "refs": [
+        "마 2:1-12"
+      ],
+      "summary": "동쪽에서 온 박사들이 별을 따라 베들레헴까지 와서 아기 예수께 경배하고 황금과 유향과 몰약을 드렸다. 헤롯 왕은 아기 예수를 두려워했다.",
+      "people": [
+        "jesus",
+        "mary",
+        "herod-great"
+      ],
+      "turning_point": false,
+      "prev": "jesus-birth",
+      "next": "flight-egypt"
+    },
+    {
+      "id": "flight-egypt",
+      "title": "이집트 피신과 귀환",
+      "era": "birth",
+      "date": "약 BC 4",
+      "date_order": 5,
+      "refs": [
+        "마 2:13-23"
+      ],
+      "summary": "헤롯 왕이 아기 예수를 죽이려 하자, 요셉은 꿈에서 천사의 말을 듣고 가족과 함께 이집트로 피신했다. 헤롯이 죽은 뒤에야 나사렛으로 돌아왔다.",
+      "people": [
+        "jesus",
+        "mary",
+        "joseph",
+        "herod-great"
+      ],
+      "turning_point": false,
+      "prev": "magi",
+      "next": "jesus-temple-boy"
+    },
+    {
+      "id": "jesus-temple-boy",
+      "title": "열두 살 소년 예수, 성전에서",
+      "era": "birth",
+      "date": "약 AD 8",
+      "date_order": 6,
+      "refs": [
+        "눅 2:41-52"
+      ],
+      "summary": "열두 살이 된 예수는 가족과 함께 예루살렘 명절에 갔다가 성전에 남아 있었다. 부모가 찾았을 때, 예수는 성전에서 선생들과 이야기하고 있었다.",
+      "people": [
+        "jesus",
+        "mary",
+        "joseph"
+      ],
+      "turning_point": false,
+      "prev": "flight-egypt",
+      "next": "john-preaching"
+    },
+    {
+      "id": "john-preaching",
+      "title": "광야의 세례 요한",
+      "era": "birth",
+      "date": "약 AD 26",
+      "date_order": 7,
+      "refs": [
+        "마 3:1-12",
+        "막 1:2-8",
+        "눅 3:1-18"
+      ],
+      "summary": "세례 요한이 광야에서 회개를 외치며 사람들에게 세례를 베풀었다. 그는 자기는 메시아가 아니며, 자기 뒤에 오시는 분의 길을 준비한다고 말했다.",
+      "people": [
+        "john-baptist"
+      ],
+      "turning_point": true,
+      "prev": "jesus-temple-boy",
+      "next": "jesus-baptism"
+    },
+    {
+      "id": "jesus-baptism",
+      "title": "예수의 세례",
+      "era": "galilee",
+      "date": "약 AD 27",
+      "date_order": 8,
+      "refs": [
+        "마 3:13-17",
+        "막 1:9-11",
+        "눅 3:21-22"
+      ],
+      "summary": "예수가 요단 강에서 요한에게 세례를 받으셨다. 하늘이 열리고 성령이 비둘기처럼 내려오셨으며, 이는 내 사랑하는 아들이라는 음성이 들렸다.",
+      "people": [
+        "jesus",
+        "john-baptist"
+      ],
+      "turning_point": true,
+      "prev": "john-preaching",
+      "next": "jesus-temptation"
+    },
+    {
+      "id": "jesus-temptation",
+      "title": "광야의 시험",
+      "era": "galilee",
+      "date": "약 AD 27",
+      "date_order": 9,
+      "refs": [
+        "마 4:1-11",
+        "막 1:12-13",
+        "눅 4:1-13"
+      ],
+      "summary": "예수는 세례를 받으신 뒤 광야에서 사십 일 동안 금식하며 마귀의 시험을 받으셨다. 빵과 권력과 명예의 유혹을 모두 말씀으로 이기셨다.",
+      "people": [
+        "jesus"
+      ],
+      "turning_point": false,
+      "prev": "jesus-baptism",
+      "next": "first-disciples"
+    },
+    {
+      "id": "first-disciples",
+      "title": "첫 제자들 부름",
+      "era": "galilee",
+      "date": "약 AD 27",
+      "date_order": 10,
+      "refs": [
+        "요 1:35-51",
+        "막 1:16-20"
+      ],
+      "summary": "예수는 갈릴리에서 첫 제자들을 부르셨다. 어부였던 베드로와 야고보, 요한은 그물을 버려두고 예수를 따랐다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "james-zebedee"
+      ],
+      "turning_point": true,
+      "prev": "jesus-temptation",
+      "next": "cana-wedding"
+    },
+    {
+      "id": "cana-wedding",
+      "title": "가나의 혼인 잔치",
+      "era": "galilee",
+      "date": "약 AD 27",
+      "date_order": 11,
+      "refs": [
+        "요 2:1-11"
+      ],
+      "summary": "가나의 혼인 잔치에서 포도주가 떨어지자, 예수는 물을 포도주로 바꾸셨다. 이것은 예수가 행하신 첫 번째 기적이었다.",
+      "people": [
+        "jesus",
+        "mary"
+      ],
+      "turning_point": false,
+      "prev": "first-disciples",
+      "next": "nicodemus"
+    },
+    {
+      "id": "nicodemus",
+      "title": "니고데모와 밤의 대화",
+      "era": "galilee",
+      "date": "약 AD 27",
+      "date_order": 12,
+      "refs": [
+        "요 3:1-21"
+      ],
+      "summary": "유대의 지도자 니고데모가 밤에 몰래 예수를 찾아왔다. 예수는 그에게 거듭나야 하나님 나라를 볼 수 있다고 말씀하셨다.",
+      "people": [
+        "jesus",
+        "nicodemus"
+      ],
+      "turning_point": false,
+      "prev": "cana-wedding",
+      "next": "samaritan-woman"
+    },
+    {
+      "id": "samaritan-woman",
+      "title": "사마리아 여인과의 만남",
+      "era": "galilee",
+      "date": "약 AD 27",
+      "date_order": 13,
+      "refs": [
+        "요 4:1-42"
+      ],
+      "summary": "예수는 사마리아 수가 성의 우물가에서 한 여인과 대화를 나누셨다. 여인은 예수가 메시아임을 알고 자기 동네 사람들에게 알렸고, 많은 사람이 예수를 믿었다.",
+      "people": [
+        "jesus",
+        "samaritan-woman"
+      ],
+      "turning_point": false,
+      "prev": "nicodemus",
+      "next": "nazareth-sermon"
+    },
+    {
+      "id": "nazareth-sermon",
+      "title": "나사렛에서 전하신 말씀",
+      "era": "galilee",
+      "date": "약 AD 28",
+      "date_order": 14,
+      "refs": [
+        "눅 4:16-30"
+      ],
+      "summary": "예수는 고향 나사렛의 회당에서 성경을 읽고 이 말씀이 오늘 이루어졌다고 말씀하셨다. 고향 사람들은 예수를 받아들이지 않고 내쫓았다.",
+      "people": [
+        "jesus"
+      ],
+      "turning_point": false,
+      "prev": "samaritan-woman",
+      "next": "calling-matthew"
+    },
+    {
+      "id": "calling-matthew",
+      "title": "마태를 부르심",
+      "era": "galilee",
+      "date": "약 AD 28",
+      "date_order": 15,
+      "refs": [
+        "마 9:9-13",
+        "막 2:13-17",
+        "눅 5:27-32"
+      ],
+      "summary": "예수는 세금 걷는 곳에 앉아 있던 세리 마태를 나를 따르라고 부르셨다. 마태는 즉시 일어나 예수를 따랐고, 예수는 세리들과 함께 식사하셨다.",
+      "people": [
+        "jesus",
+        "matthew"
+      ],
+      "turning_point": false,
+      "prev": "nazareth-sermon",
+      "next": "sermon-mount"
+    },
+    {
+      "id": "sermon-mount",
+      "title": "산상수훈",
+      "era": "galilee",
+      "date": "약 AD 28",
+      "date_order": 16,
+      "refs": [
+        "마 5:1-7:29"
+      ],
+      "summary": "예수는 산에 앉아 무리를 가르치셨다. 가난한 자의 복, 원수를 사랑하라는 말씀, 기도와 삶에 대한 가르침이 담긴, 예수의 가장 유명한 설교이다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "matthew"
+      ],
+      "turning_point": true,
+      "prev": "calling-matthew",
+      "next": "sending-twelve"
+    },
+    {
+      "id": "sending-twelve",
+      "title": "열두 제자 파송",
+      "era": "galilee",
+      "date": "약 AD 28",
+      "date_order": 17,
+      "refs": [
+        "마 10:1-42",
+        "막 6:7-13",
+        "눅 9:1-6"
+      ],
+      "summary": "예수는 열두 제자를 뽑아 둘씩 짝지어 보내셨다. 귀신을 쫓고 병을 고치며 하나님의 나라가 가까웠다고 전하라고 하셨다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "james-zebedee",
+        "matthew",
+        "thomas",
+        "judas"
+      ],
+      "turning_point": false,
+      "prev": "sermon-mount",
+      "next": "calming-storm"
+    },
+    {
+      "id": "calming-storm",
+      "title": "풍랑을 잔잔하게 하심",
+      "era": "galilee",
+      "date": "약 AD 28",
+      "date_order": 18,
+      "refs": [
+        "마 8:23-27",
+        "막 4:35-41",
+        "눅 8:22-25"
+      ],
+      "summary": "갈릴리 바다에서 큰 풍랑이 일자 제자들이 두려워했다. 예수는 일어나 바람과 바다를 꾸짖으셨고, 바다가 잔잔해졌다. 제자들은 이분이 누구인가 하고 놀랐다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john"
+      ],
+      "turning_point": false,
+      "prev": "sending-twelve",
+      "next": "feeding-5000"
+    },
+    {
+      "id": "feeding-5000",
+      "title": "오병이어",
+      "era": "galilee",
+      "date": "약 AD 29",
+      "date_order": 19,
+      "refs": [
+        "마 14:13-21",
+        "막 6:30-44",
+        "눅 9:10-17",
+        "요 6:1-14"
+      ],
+      "summary": "오천 명이 넘는 무리가 예수의 말씀을 듣다가 배가 고팠다. 예수는 소년에게서 받은 떡 다섯 개와 물고기 두 마리로 모두를 먹이시고 열두 바구니를 남겼다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john"
+      ],
+      "turning_point": true,
+      "prev": "calming-storm",
+      "next": "walking-water"
+    },
+    {
+      "id": "walking-water",
+      "title": "물 위를 걸으심",
+      "era": "galilee",
+      "date": "약 AD 29",
+      "date_order": 20,
+      "refs": [
+        "마 14:22-33",
+        "막 6:45-52",
+        "요 6:16-21"
+      ],
+      "summary": "밤에 바다 위를 걸어오시는 예수를 본 제자들이 유령이라 두려워했다. 예수는 안심하라, 나다라고 하셨고, 베드로는 물 위를 걸어 예수께 나아갔다가 두려워져 빠졌으나 예수께서 붙잡아 주셨다.",
+      "people": [
+        "jesus",
+        "peter"
+      ],
+      "turning_point": false,
+      "prev": "feeding-5000",
+      "next": "peter-confession"
+    },
+    {
+      "id": "peter-confession",
+      "title": "베드로의 고백",
+      "era": "galilee",
+      "date": "약 AD 29",
+      "date_order": 21,
+      "refs": [
+        "마 16:13-20",
+        "막 8:27-30",
+        "눅 9:18-20"
+      ],
+      "summary": "예수가 너희는 나를 누구라 하느냐고 묻자 베드로가 주는 그리스도, 살아 계신 하나님의 아들이라고 고백했다. 예수는 이 고백 위에 교회를 세우겠다고 말씀하셨다.",
+      "people": [
+        "jesus",
+        "peter"
+      ],
+      "turning_point": true,
+      "prev": "walking-water",
+      "next": "transfiguration"
+    },
+    {
+      "id": "transfiguration",
+      "title": "변화산",
+      "era": "galilee",
+      "date": "약 AD 29",
+      "date_order": 22,
+      "refs": [
+        "마 17:1-8",
+        "막 9:2-8",
+        "눅 9:28-36"
+      ],
+      "summary": "예수는 베드로, 야고보, 요한을 데리고 높은 산에 오르셨다. 그곳에서 예수의 모습이 빛나게 변하고 모세와 엘리야가 나타났으며, 하늘에서 이는 내 사랑하는 아들이라는 음성이 들렸다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "james-zebedee"
+      ],
+      "turning_point": true,
+      "prev": "peter-confession",
+      "next": "bethany-home"
+    },
+    {
+      "id": "bethany-home",
+      "title": "베다니의 집",
+      "era": "galilee",
+      "date": "약 AD 29",
+      "date_order": 23,
+      "refs": [
+        "눅 10:38-42"
+      ],
+      "summary": "예수는 베다니에 있는 마르다와 마리아의 집을 자주 찾으셨다. 마리아는 예수의 발치에 앉아 말씀을 들었고, 마르다는 일하느라 분주했다.",
+      "people": [
+        "jesus",
+        "martha",
+        "mary-bethany"
+      ],
+      "turning_point": false,
+      "prev": "transfiguration",
+      "next": "lazarus"
+    },
+    {
+      "id": "lazarus",
+      "title": "나사로를 살리심",
+      "era": "galilee",
+      "date": "약 AD 30",
+      "date_order": 24,
+      "refs": [
+        "요 11:1-44"
+      ],
+      "summary": "베다니의 나사로가 병으로 죽어 무덤에 들어간 지 나흘이 되었을 때, 예수는 무덤 앞에 서서 나사로야, 나오라고 외치셨고 나사로는 살아 나왔다.",
+      "people": [
+        "jesus",
+        "martha",
+        "mary-bethany",
+        "lazarus"
+      ],
+      "turning_point": true,
+      "prev": "bethany-home",
+      "next": "zacchaeus"
+    },
+    {
+      "id": "zacchaeus",
+      "title": "삭개오를 만나심",
+      "era": "galilee",
+      "date": "약 AD 30",
+      "date_order": 25,
+      "refs": [
+        "눅 19:1-10"
+      ],
+      "summary": "여리고의 세리장 삭개오는 키가 작아 뽕나무에 올라 예수를 보았다. 예수는 삭개오의 집에 머무르셨고, 삭개오는 빼앗은 것을 네 배로 갚겠다고 했다.",
+      "people": [
+        "jesus",
+        "zacchaeus"
+      ],
+      "turning_point": false,
+      "prev": "lazarus",
+      "next": "triumphal-entry"
+    },
+    {
+      "id": "triumphal-entry",
+      "title": "예루살렘 입성",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 26,
+      "refs": [
+        "마 21:1-11",
+        "막 11:1-11",
+        "눅 19:28-44",
+        "요 12:12-19"
+      ],
+      "summary": "예수는 나귀를 타고 예루살렘에 들어가셨다. 무리는 종려나무 가지를 흔들며 호산나라고 외쳤다. 일주일 뒤면 십자가가 기다리고 있었다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john"
+      ],
+      "turning_point": true,
+      "prev": "zacchaeus",
+      "next": "temple-cleansing"
+    },
+    {
+      "id": "temple-cleansing",
+      "title": "성전 정화",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 27,
+      "refs": [
+        "마 21:12-17",
+        "막 11:15-19",
+        "눅 19:45-48"
+      ],
+      "summary": "예수는 성전에서 장사하는 사람들의 상을 뒤엎고 내 집은 기도하는 집이라고 하셨다. 이 일로 종교 지도자들의 미움이 커졌다.",
+      "people": [
+        "jesus",
+        "caiaphas"
+      ],
+      "turning_point": false,
+      "prev": "triumphal-entry",
+      "next": "judas-betrayal"
+    },
+    {
+      "id": "judas-betrayal",
+      "title": "유다의 배신",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 28,
+      "refs": [
+        "마 26:14-16",
+        "마 26:47-50"
+      ],
+      "summary": "제자 유다는 대제사장들을 찾아가 은 삼십을 받고 예수를 넘기기로 약속했다. 나중에 그는 입맞춤으로 예수를 가리켜 체포하게 했다.",
+      "people": [
+        "judas",
+        "jesus",
+        "caiaphas"
+      ],
+      "turning_point": true,
+      "prev": "temple-cleansing",
+      "next": "last-supper"
+    },
+    {
+      "id": "last-supper",
+      "title": "최후의 만찬",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 29,
+      "refs": [
+        "마 26:17-30",
+        "막 14:12-26",
+        "눅 22:7-23",
+        "요 13:1-30"
+      ],
+      "summary": "유월절 저녁, 예수는 제자들과 마지막 식사를 하셨다. 떡과 잔을 나누며 이것은 너희를 위한 내 몸이요 내 피라고 하셨고, 제자들의 발을 씻어 섬김의 본을 보이셨다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "judas",
+        "thomas",
+        "matthew"
+      ],
+      "turning_point": true,
+      "prev": "judas-betrayal",
+      "next": "gethsemane"
+    },
+    {
+      "id": "gethsemane",
+      "title": "겟세마네 기도",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 30,
+      "refs": [
+        "마 26:36-46",
+        "막 14:32-42",
+        "눅 22:39-46"
+      ],
+      "summary": "식사를 마친 예수는 겟세마네 동산에서 간절히 기도하셨다. 내 뜻대로 마옵시고 아버지의 뜻대로 하옵소서라고 하셨으나, 제자들은 졸고 있었다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "james-zebedee"
+      ],
+      "turning_point": true,
+      "prev": "last-supper",
+      "next": "arrest-trial"
+    },
+    {
+      "id": "arrest-trial",
+      "title": "체포와 재판",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 31,
+      "refs": [
+        "마 26:47-27:26",
+        "막 14:43-15:15",
+        "눅 22:47-23:25",
+        "요 18:1-19:16"
+      ],
+      "summary": "유다가 데려온 무리가 예수를 붙잡았다. 예수는 대제사장 앞과 빌라도 앞에서 재판을 받으셨다. 베드로는 그 밤에 세 번 예수를 모른다고 했다.",
+      "people": [
+        "jesus",
+        "peter",
+        "judas",
+        "caiaphas",
+        "pilate",
+        "herod-antipas"
+      ],
+      "turning_point": true,
+      "prev": "gethsemane",
+      "next": "crucifixion"
+    },
+    {
+      "id": "crucifixion",
+      "title": "십자가",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 32,
+      "refs": [
+        "마 27:32-56",
+        "막 15:21-41",
+        "눅 23:26-49",
+        "요 19:17-30"
+      ],
+      "summary": "예수는 십자가에 달리셨다. 다 이루었다고 말씀하신 뒤 숨을 거두셨고, 해가 어두워지고 성전 휘장이 찢어졌다. 어머니 마리아와 요한, 막달라 마리아가 그 곁을 지켰다.",
+      "people": [
+        "jesus",
+        "mary",
+        "john",
+        "mary-magdalene",
+        "pilate",
+        "nicodemus"
+      ],
+      "turning_point": true,
+      "prev": "arrest-trial",
+      "next": "burial"
+    },
+    {
+      "id": "burial",
+      "title": "무덤에 묻히심",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 33,
+      "refs": [
+        "마 27:57-66",
+        "막 15:42-47",
+        "눅 23:50-56",
+        "요 19:38-42"
+      ],
+      "summary": "아리마대 사람 요셉은 빌라도에게 예수의 시신을 받아 자기 새 무덤에 모셨다. 니고데모가 향품을 가져왔고, 여인들은 장례를 지켜보았다.",
+      "people": [
+        "jesus",
+        "joseph-arimathea",
+        "nicodemus",
+        "mary-magdalene"
+      ],
+      "turning_point": false,
+      "prev": "crucifixion",
+      "next": "resurrection"
+    },
+    {
+      "id": "resurrection",
+      "title": "부활",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 34,
+      "refs": [
+        "마 28:1-10",
+        "막 16:1-8",
+        "눅 24:1-12",
+        "요 20:1-18"
+      ],
+      "summary": "안식일 다음 날 새벽, 막달라 마리아가 무덤을 찾았을 때 돌이 옮겨져 있고 무덤이 비어 있었다. 부활하신 예수는 마리아와 제자들에게 나타나셨다.",
+      "people": [
+        "jesus",
+        "mary-magdalene",
+        "peter",
+        "john"
+      ],
+      "turning_point": true,
+      "prev": "burial",
+      "next": "emmaus"
+    },
+    {
+      "id": "emmaus",
+      "title": "엠마오 길에서",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 35,
+      "refs": [
+        "눅 24:13-35"
+      ],
+      "summary": "부활하신 예수는 엠마오로 가던 두 제자와 동행하며 성경을 풀어 주셨다. 떡을 떼실 때에야 그들은 예수인 줄 알아보고, 기뻐하며 예루살렘으로 돌아갔다.",
+      "people": [
+        "jesus"
+      ],
+      "turning_point": false,
+      "prev": "resurrection",
+      "next": "thomas"
+    },
+    {
+      "id": "thomas",
+      "title": "도마의 고백",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 36,
+      "refs": [
+        "요 20:24-29"
+      ],
+      "summary": "부활하신 예수를 보지 못한 도마는 못 자국을 보기 전에는 믿지 않겠다고 했다. 일주일 뒤 예수는 도마에게 손과 옆구리를 보이셨고, 도마는 나의 주, 나의 하나님이라고 고백했다.",
+      "people": [
+        "jesus",
+        "thomas"
+      ],
+      "turning_point": false,
+      "prev": "emmaus",
+      "next": "ascension"
+    },
+    {
+      "id": "ascension",
+      "title": "승천",
+      "era": "jerusalem",
+      "date": "약 AD 30",
+      "date_order": 37,
+      "refs": [
+        "눅 24:50-53",
+        "행 1:6-11"
+      ],
+      "summary": "예수는 부활하신 뒤 사십 일 동안 제자들에게 나타나 하나님 나라를 말씀하시고, 올리브 산에서 하늘로 올라가셨다. 제자들은 예루살렘으로 돌아가 약속된 성령을 기다렸다.",
+      "people": [
+        "jesus",
+        "peter",
+        "john",
+        "matthias",
+        "james-brother"
+      ],
+      "turning_point": true,
+      "prev": "thomas",
+      "next": "pentecost"
+    },
+    {
+      "id": "pentecost",
+      "title": "오순절",
+      "era": "church",
+      "date": "약 AD 30",
+      "date_order": 38,
+      "refs": [
+        "행 2:1-41"
+      ],
+      "summary": "오순절 날, 제자들이 모여 기도할 때 성령이 불의 혀처럼 내려왔다. 베드로가 일어나 설교하자 그날 삼천 명이 세례를 받고 교회가 태어났다.",
+      "people": [
+        "peter",
+        "john",
+        "james-brother"
+      ],
+      "turning_point": true,
+      "prev": "ascension",
+      "next": "early-church"
+    },
+    {
+      "id": "early-church",
+      "title": "초대교회의 공동체 생활",
+      "era": "church",
+      "date": "약 AD 30",
+      "date_order": 39,
+      "refs": [
+        "행 2:42-47",
+        "행 4:32-37"
+      ],
+      "summary": "초대교회 사람들은 함께 모여 말씀을 듣고 떡을 떼고 기도했다. 가진 것을 나누며 서로를 돌보았고, 날마다 구원받는 사람이 늘어났다.",
+      "people": [
+        "peter",
+        "john",
+        "barnabas"
+      ],
+      "turning_point": false,
+      "prev": "pentecost",
+      "next": "peter-john-healing"
+    },
+    {
+      "id": "peter-john-healing",
+      "title": "앉은뱅이를 일으킴",
+      "era": "church",
+      "date": "약 AD 30",
+      "date_order": 40,
+      "refs": [
+        "행 3:1-10"
+      ],
+      "summary": "베드로와 요한이 성전으로 올라가던 중, 태어날 때부터 걷지 못하던 사람을 만났다. 베드로는 예수 그리스도의 이름으로 일어나 걸으라고 했고, 그 사람이 일어나 걸었다.",
+      "people": [
+        "peter",
+        "john"
+      ],
+      "turning_point": false,
+      "prev": "early-church",
+      "next": "ananias-sapphira"
+    },
+    {
+      "id": "ananias-sapphira",
+      "title": "아나니아와 삽비라",
+      "era": "church",
+      "date": "약 AD 30",
+      "date_order": 41,
+      "refs": [
+        "행 5:1-11"
+      ],
+      "summary": "아나니아와 삽비라 부부는 밭을 팔고 돈을 일부만 내놓으면서 전부 내놓은 것처럼 속였다. 베드로가 그 거짓을 꾸짖자 두 사람은 그 자리에서 죽었다.",
+      "people": [
+        "peter"
+      ],
+      "turning_point": false,
+      "prev": "peter-john-healing",
+      "next": "stephen-martyrdom"
+    },
+    {
+      "id": "stephen-martyrdom",
+      "title": "스데반 순교",
+      "era": "church",
+      "date": "약 AD 33",
+      "date_order": 42,
+      "refs": [
+        "행 6:8-7:60"
+      ],
+      "summary": "집사 스데반은 지혜와 성령이 충만한 사람으로, 공의회 앞에서 담대히 복음을 전했다. 돌에 맞으면서도 주 예수여, 내 영혼을 받으소서라고 기도하며 죽었다.",
+      "people": [
+        "stephen",
+        "paul",
+        "philip"
+      ],
+      "turning_point": true,
+      "prev": "ananias-sapphira",
+      "next": "scattering"
+    },
+    {
+      "id": "scattering",
+      "title": "핍박으로 흩어진 성도들",
+      "era": "church",
+      "date": "약 AD 33",
+      "date_order": 43,
+      "refs": [
+        "행 8:1-4"
+      ],
+      "summary": "스데반의 순교 뒤 예루살렘 교회에 큰 핍박이 일어나 성도들이 사방으로 흩어졌다. 흩어진 사람들은 가는 곳마다 복음을 전했다.",
+      "people": [
+        "philip",
+        "paul"
+      ],
+      "turning_point": false,
+      "prev": "stephen-martyrdom",
+      "next": "philip-ethiopian"
+    },
+    {
+      "id": "philip-ethiopian",
+      "title": "빌립과 에디오피아 내시",
+      "era": "church",
+      "date": "약 AD 34",
+      "date_order": 44,
+      "refs": [
+        "행 8:26-40"
+      ],
+      "summary": "빌립은 성령의 인도대로 광야 길에서 에디오피아의 내시를 만났다. 이사야의 글을 풀어 예수를 전했고, 내시는 물이 있는 곳에서 세례를 받았다.",
+      "people": [
+        "philip"
+      ],
+      "turning_point": false,
+      "prev": "scattering",
+      "next": "saul-conversion"
+    },
+    {
+      "id": "saul-conversion",
+      "title": "사울의 회심",
+      "era": "church",
+      "date": "약 AD 34",
+      "date_order": 45,
+      "refs": [
+        "행 9:1-19"
+      ],
+      "summary": "교회를 핍박하던 사울은 다메섹으로 가던 길에 하늘에서 빛을 보고 부활하신 예수를 만났다. 눈이 먼 사울은 다메섹에서 아나니아의 안수를 받고 시력을 되찾아 세례를 받았다.",
+      "people": [
+        "paul",
+        "ananias"
+      ],
+      "turning_point": true,
+      "prev": "philip-ethiopian",
+      "next": "peter-cornelius"
+    },
+    {
+      "id": "peter-cornelius",
+      "title": "베드로와 고넬료",
+      "era": "church",
+      "date": "약 AD 35",
+      "date_order": 46,
+      "refs": [
+        "행 10:1-48"
+      ],
+      "summary": "하나님은 베드로에게 환상을 보여 이방인을 부정하게 여기지 말라고 하셨다. 베드로는 로마 백부장 고넬료의 집에서 복음을 전했고, 이방인들에게도 성령이 내려졌다.",
+      "people": [
+        "peter",
+        "cornelius"
+      ],
+      "turning_point": true,
+      "prev": "saul-conversion",
+      "next": "antioch-church"
+    },
+    {
+      "id": "antioch-church",
+      "title": "안디옥 교회",
+      "era": "mission",
+      "date": "약 AD 42",
+      "date_order": 47,
+      "refs": [
+        "행 11:19-30"
+      ],
+      "summary": "핍박으로 흩어진 성도들이 안디옥에서 이방인에게도 복음을 전했고, 많은 사람이 믿었다. 바나바는 사울을 데려와 함께 교회를 세웠고, 그곳에서 제자들이 처음 그리스도인이라 불렸다.",
+      "people": [
+        "barnabas",
+        "paul"
+      ],
+      "turning_point": true,
+      "prev": "peter-cornelius",
+      "next": "peter-prison"
+    },
+    {
+      "id": "peter-prison",
+      "title": "야고보 순교, 베드로 구출",
+      "era": "mission",
+      "date": "약 AD 44",
+      "date_order": 48,
+      "refs": [
+        "행 12:1-19"
+      ],
+      "summary": "헤롯 왕이 야고보를 칼로 죽이고 베드로까지 잡아 가두었다. 교회가 간절히 기도하던 밤, 천사가 베드로를 감옥에서 이끌어냈다.",
+      "people": [
+        "peter",
+        "james-zebedee"
+      ],
+      "turning_point": false,
+      "prev": "antioch-church",
+      "next": "paul-first-journey"
+    },
+    {
+      "id": "paul-first-journey",
+      "title": "바울 1차 전도여행",
+      "era": "mission",
+      "date": "약 AD 46–48",
+      "date_order": 49,
+      "refs": [
+        "행 13:1-14:28"
+      ],
+      "summary": "안디옥 교회는 바울과 바나바를 안수해 파송했다. 두 사람은 구브로와 소아시아를 돌며 복음을 전하고 교회를 세웠으나, 마가는 도중에 돌아갔다.",
+      "people": [
+        "paul",
+        "barnabas",
+        "mark"
+      ],
+      "turning_point": true,
+      "prev": "peter-prison",
+      "next": "jerusalem-council"
+    },
+    {
+      "id": "jerusalem-council",
+      "title": "예루살렘 공의회",
+      "era": "mission",
+      "date": "약 AD 49",
+      "date_order": 50,
+      "refs": [
+        "행 15:1-35"
+      ],
+      "summary": "이방인이 믿을 때 할례를 받아야 하는지를 두고 예루살렘에서 공의회가 열렸다. 베드로와 바울, 야고보가 논의한 끝에 이방인에게 율법의 짐을 지우지 않기로 했다.",
+      "people": [
+        "paul",
+        "barnabas",
+        "peter",
+        "james-brother"
+      ],
+      "turning_point": true,
+      "prev": "paul-first-journey",
+      "next": "paul-second-journey"
+    },
+    {
+      "id": "paul-second-journey",
+      "title": "바울 2차 전도여행",
+      "era": "mission",
+      "date": "약 AD 49–52",
+      "date_order": 51,
+      "refs": [
+        "행 15:36-18:22"
+      ],
+      "summary": "바울은 실라와 함께 다시 여행을 떠났다. 디모데와 누가가 합류했고, 아테네에서는 아레오바고에서 설교했다. 고린도에서는 아굴라와 브리스길라를 만나 함께 일했다.",
+      "people": [
+        "paul",
+        "silas",
+        "timothy",
+        "luke",
+        "aquila",
+        "priscilla"
+      ],
+      "turning_point": true,
+      "prev": "jerusalem-council",
+      "next": "lydia-philippi"
+    },
+    {
+      "id": "lydia-philippi",
+      "title": "루디아와 빌립보 교회",
+      "era": "mission",
+      "date": "약 AD 50",
+      "date_order": 52,
+      "refs": [
+        "행 16:11-40"
+      ],
+      "summary": "바울 일행은 빌립보에서 자주 장사 루디아를 만났다. 루디아는 복음을 듣고 세례를 받고 자기 집을 내주었고, 바울과 실라는 갇혔다가 지진으로 풀려났다.",
+      "people": [
+        "paul",
+        "silas",
+        "lydia",
+        "timothy",
+        "luke"
+      ],
+      "turning_point": false,
+      "prev": "paul-second-journey",
+      "next": "athens"
+    },
+    {
+      "id": "athens",
+      "title": "아테네 아레오바고 설교",
+      "era": "mission",
+      "date": "약 AD 51",
+      "date_order": 53,
+      "refs": [
+        "행 17:16-34"
+      ],
+      "summary": "바울은 아테네에 가득한 우상들을 보고 아레오바고에서 알지 못하는 신을 전하며 부활을 선포했다. 어떤 사람들은 믿었고, 어떤 사람들은 비웃었다.",
+      "people": [
+        "paul"
+      ],
+      "turning_point": false,
+      "prev": "lydia-philippi",
+      "next": "paul-third-journey"
+    },
+    {
+      "id": "paul-third-journey",
+      "title": "바울 3차 전도여행",
+      "era": "mission",
+      "date": "약 AD 53–57",
+      "date_order": 54,
+      "refs": [
+        "행 18:23-21:17"
+      ],
+      "summary": "바울은 다시 에베소를 중심으로 소아시아와 마케도니아를 돌았다. 아굴라와 브리스길라는 아볼로에게 더 정확한 가르침을 주었고, 에베소에서는 큰 소동이 일어났다.",
+      "people": [
+        "paul",
+        "aquila",
+        "priscilla",
+        "apollos",
+        "timothy"
+      ],
+      "turning_point": false,
+      "prev": "athens",
+      "next": "paul-arrest"
+    },
+    {
+      "id": "paul-arrest",
+      "title": "바울 체포",
+      "era": "mission",
+      "date": "약 AD 57",
+      "date_order": 55,
+      "refs": [
+        "행 21:17-23:35"
+      ],
+      "summary": "바울이 예루살렘에 도착했을 때 유대인들이 소동을 일으켰다. 로마 군대가 바울을 체포해 가이사랴로 보냈고, 바울은 황제에게 상소했다.",
+      "people": [
+        "paul",
+        "james-brother"
+      ],
+      "turning_point": true,
+      "prev": "paul-third-journey",
+      "next": "paul-rome"
+    },
+    {
+      "id": "paul-rome",
+      "title": "바울의 로마행",
+      "era": "rome",
+      "date": "약 AD 60",
+      "date_order": 56,
+      "refs": [
+        "행 27:1-28:31"
+      ],
+      "summary": "바울은 배를 타고 로마로 가던 중 큰 폭풍과 난파를 만났으나 모두 살아남았다. 로마에 도착한 바울은 셋집에 머물며 찾아오는 사람들에게 복음을 전했다.",
+      "people": [
+        "paul",
+        "luke"
+      ],
+      "turning_point": true,
+      "prev": "paul-arrest",
+      "next": "peter-paul-martyrdom"
+    },
+    {
+      "id": "peter-paul-martyrdom",
+      "title": "베드로와 바울의 순교",
+      "era": "rome",
+      "date": "약 AD 64–67",
+      "date_order": 57,
+      "refs": [
+        "딤후 4:6-8",
+        "벧후 1:13-15"
+      ],
+      "summary": "전해지는 이야기에 따르면, 베드로와 바울은 네로 황제의 박해 때 로마에서 순교했다. 베드로는 거꾸로 십자가에 달렸다고 전해진다. 두 사람의 죽음으로 사도 시대가 저물었다.",
+      "people": [
+        "peter",
+        "paul",
+        "mark"
+      ],
+      "turning_point": true,
+      "prev": "paul-rome",
+      "next": "jerusalem-destruction"
+    },
+    {
+      "id": "jerusalem-destruction",
+      "title": "예루살렘 멸망",
+      "era": "rome",
+      "date": "약 AD 70",
+      "date_order": 58,
+      "refs": [
+        "눅 21:20-24",
+        "마 24:1-2"
+      ],
+      "summary": "예수가 예언하신 대로, 로마 군대가 예루살렘을 에워싸고 성전을 무너뜨렸다. 이 일로 성전을 중심으로 한 유대교 시대가 끝나고, 교회는 예루살렘을 넘어 흩어져 퍼져 나갔다.",
+      "people": [],
+      "turning_point": true,
+      "prev": "peter-paul-martyrdom",
+      "next": "gospels-written"
+    },
+    {
+      "id": "gospels-written",
+      "title": "복음서들이 기록됨",
+      "era": "rome",
+      "date": "약 AD 60–90",
+      "date_order": 59,
+      "refs": [
+        "눅 1:1-4",
+        "요 20:30-31"
+      ],
+      "summary": "마태와 마가, 누가와 요한은 예수의 생애와 가르침을 각각의 복음서에 기록했다. 서로 다른 관점에서 쓰인 네 복음서가 교회의 보물이 되었다.",
+      "people": [
+        "matthew",
+        "luke",
+        "mark",
+        "john"
+      ],
+      "turning_point": false,
+      "prev": "jerusalem-destruction",
+      "next": "revelation"
+    },
+    {
+      "id": "revelation",
+      "title": "요한계시록",
+      "era": "rome",
+      "date": "약 AD 95",
+      "date_order": 60,
+      "refs": [
+        "계 1:1-3",
+        "계 21:1-4",
+        "계 22:20-21"
+      ],
+      "summary": "늙은 요한은 밧모 섬에 유배되어 환상을 보았다. 박해받는 교회에게 예수 그리스도의 승리와 새 하늘과 새 땅을 보여주는 계시록을 기록했다.",
+      "people": [
+        "john"
+      ],
+      "turning_point": true,
+      "prev": "gospels-written",
+      "next": null
+    }
+  ],
+  "people": [
+    {
+      "id": "jesus",
+      "name": "예수",
+      "role": "메시아, 하나님의 아들",
+      "era": "galilee",
+      "summary": "하나님의 아들로 이 땅에 오신 구원자. 갈릴리에서 가르치고 기적을 행하다가, 십자가에 달려 죽으시고 부활하심으로 구원의 길을 여셨다.",
+      "turning_point": "십자가와 부활로 구원의 길을 여심",
+      "key_events": [
+        "jesus-birth",
+        "jesus-baptism",
+        "sermon-mount",
+        "transfiguration",
+        "last-supper",
+        "crucifixion",
+        "resurrection",
+        "ascension"
+      ]
+    },
+    {
+      "id": "john-baptist",
+      "name": "세례 요한",
+      "role": "예수의 길을 준비한 선지자",
+      "era": "birth",
+      "summary": "광야에서 회개를 외치며 사람들에게 세례를 준 선지자. 예수보다 먼저 와서 메시아의 길을 준비했고, 예수에게 세례를 베풀었다.",
+      "turning_point": "예수에게 세례를 베풀며 메시아를 세상에 알림",
+      "key_events": [
+        "john-birth",
+        "john-preaching",
+        "jesus-baptism"
+      ]
+    },
+    {
+      "id": "mary",
+      "name": "마리아",
+      "role": "예수의 어머니",
+      "era": "birth",
+      "summary": "나사렛의 젊은 여인으로, 천사의 말을 믿고 예수를 낳았다. 예수의 탄생부터 십자가 곁까지 함께한 어머니이다.",
+      "turning_point": "천사의 말을 믿고 메시아의 어머니가 됨",
+      "key_events": [
+        "angel-mary",
+        "jesus-birth",
+        "cana-wedding",
+        "crucifixion"
+      ]
+    },
+    {
+      "id": "joseph",
+      "name": "요셉",
+      "role": "예수의 법적인 아버지, 목수",
+      "era": "birth",
+      "summary": "마리아의 약혼자였던 목수. 꿈에서 천사의 말을 듣고 마리아를 아내로 맞이해 아기 예수를 지키고 길렀다.",
+      "turning_point": "천사의 말을 믿고 마리아와 아기 예수를 지킴",
+      "key_events": [
+        "jesus-birth",
+        "flight-egypt"
+      ]
+    },
+    {
+      "id": "peter",
+      "name": "베드로",
+      "role": "열두 제자의 대표, 교회의 기둥",
+      "era": "galilee",
+      "summary": "갈릴리 어부 출신으로 예수의 첫 제자가 된 사람. 예수를 세 번 부인했으나 부활하신 예수께 회복되어 오순절에 교회를 이끌었다.",
+      "turning_point": "부활하신 예수께 회복되어 교회의 기둥이 됨",
+      "key_events": [
+        "first-disciples",
+        "peter-confession",
+        "gethsemane",
+        "pentecost",
+        "peter-cornelius",
+        "peter-prison"
+      ]
+    },
+    {
+      "id": "john",
+      "name": "요한",
+      "role": "사랑받는 제자, 계시록의 저자",
+      "era": "galilee",
+      "summary": "세베대의 아들로, 예수가 가장 아낀 제자 중 한 사람. 십자가 곁을 지켰고, 말년에는 밧모 섬에서 계시록을 기록했다.",
+      "turning_point": "십자가 곁을 지킨 제자에서 계시록의 저자가 됨",
+      "key_events": [
+        "first-disciples",
+        "transfiguration",
+        "crucifixion",
+        "revelation"
+      ]
+    },
+    {
+      "id": "james-zebedee",
+      "name": "야고보(세베대)",
+      "role": "열두 제자 중 한 사람",
+      "era": "galilee",
+      "summary": "요한의 형으로, 예수의 가장 가까운 제자 세 사람 중 한 사람이었다. 사도 중 가장 먼저 순교했다.",
+      "turning_point": "사도 중 가장 먼저 목숨을 바침",
+      "key_events": [
+        "first-disciples",
+        "transfiguration",
+        "peter-prison"
+      ]
+    },
+    {
+      "id": "matthew",
+      "name": "마태",
+      "role": "세리 출신 제자, 마태복음의 저자",
+      "era": "galilee",
+      "summary": "로마를 위해 세금을 걷던 세리였으나 예수의 부름을 받고 제자가 되었다. 유대인을 위해 마태복음을 기록했다.",
+      "turning_point": "세리에서 제자이자 복음서 저자가 됨",
+      "key_events": [
+        "calling-matthew",
+        "last-supper",
+        "gospels-written"
+      ]
+    },
+    {
+      "id": "thomas",
+      "name": "도마",
+      "role": "의심에서 고백으로 나아간 제자",
+      "era": "jerusalem",
+      "summary": "열두 제자 중 한 사람으로, 부활을 직접 보기 전에는 믿지 못하겠다고 했다. 부활하신 예수를 만나 나의 주, 나의 하나님이라고 고백했다.",
+      "turning_point": "부활하신 예수를 만나 의심에서 고백으로 바뀜",
+      "key_events": [
+        "last-supper",
+        "thomas",
+        "ascension"
+      ]
+    },
+    {
+      "id": "judas",
+      "name": "유다 이스카리옷",
+      "role": "예수를 판 제자",
+      "era": "jerusalem",
+      "summary": "열두 제자 중 한 사람이었으나, 은 삼십에 예수를 대제사장들에게 넘겼다. 배신 후 스스로 목숨을 끊었다.",
+      "turning_point": "은 삼십에 스승을 배신함",
+      "key_events": [
+        "judas-betrayal",
+        "last-supper",
+        "arrest-trial"
+      ]
+    },
+    {
+      "id": "mary-magdalene",
+      "name": "막달라 마리아",
+      "role": "부활의 첫 증인",
+      "era": "jerusalem",
+      "summary": "예수께 일곱 귀신에서 고침 받은 여인으로, 예수를 끝까지 따랐다. 부활하신 예수를 가장 먼저 만난 증인이 되었다.",
+      "turning_point": "부활의 첫 증인이 됨",
+      "key_events": [
+        "crucifixion",
+        "burial",
+        "resurrection"
+      ]
+    },
+    {
+      "id": "martha",
+      "name": "마르다",
+      "role": "베다니의 여인, 나사로의 누나",
+      "era": "galilee",
+      "summary": "베다니에 살던 마리아의 언니로, 예수를 집에 모시던 여인. 동생 나사로가 죽었을 때 예수를 믿는다고 고백했다.",
+      "turning_point": "나사로의 죽음 앞에서 부활을 믿는다고 고백함",
+      "key_events": [
+        "bethany-home",
+        "lazarus"
+      ]
+    },
+    {
+      "id": "mary-bethany",
+      "name": "마리아(베다니)",
+      "role": "예수의 발에 향유를 부은 여인",
+      "era": "galilee",
+      "summary": "베다니에 살던 마르다의 동생으로, 예수의 말씀 듣기를 가장 좋아했다. 동생 나사로가 죽었을 때 예수께 나아갔다.",
+      "turning_point": "예수의 말씀 앞에 앉은 사람에서 부활의 증인이 됨",
+      "key_events": [
+        "bethany-home",
+        "lazarus"
+      ]
+    },
+    {
+      "id": "lazarus",
+      "name": "나사로",
+      "role": "죽음에서 살아난 사람",
+      "era": "galilee",
+      "summary": "베다니에 살던 마르다와 마리아의 동생으로, 병으로 죽어 무덤에 들어간 지 나흘 만에 예수께 살아났다.",
+      "turning_point": "무덤에서 살아나 예수가 부활이심을 보여줌",
+      "key_events": [
+        "bethany-home",
+        "lazarus"
+      ]
+    },
+    {
+      "id": "nicodemus",
+      "name": "니고데모",
+      "role": "밤에 예수를 찾아온 바리새인",
+      "era": "galilee",
+      "summary": "유대의 지도자이자 바리새인으로, 밤에 몰래 예수를 찾아와 거듭남에 대해 들었다. 나중에는 예수의 장례를 도왔다.",
+      "turning_point": "밤의 방문자에서 예수의 장례를 돕는 사람으로 바뀜",
+      "key_events": [
+        "nicodemus",
+        "crucifixion",
+        "burial"
+      ]
+    },
+    {
+      "id": "zacchaeus",
+      "name": "삭개오",
+      "role": "회개한 세리장",
+      "era": "galilee",
+      "summary": "여리고의 세리장으로, 돈 때문에 사람들에게 미움을 받았다. 뽕나무에 올라 예수를 보고는 빼앗은 것을 네 배로 갚겠다고 했다.",
+      "turning_point": "예수를 만난 뒤 빼앗은 것을 네 배로 갚겠다고 결심함",
+      "key_events": [
+        "zacchaeus"
+      ]
+    },
+    {
+      "id": "pilate",
+      "name": "빌라도",
+      "role": "예수를 십자가에 넘긴 로마 총독",
+      "era": "jerusalem",
+      "summary": "유대를 다스리던 로마 총독으로, 예수에게서 죄를 찾지 못했으면서도 무리의 요구에 못 이겨 십자가형을 선고했다.",
+      "turning_point": "무죄를 알면서도 십자가형을 선고함",
+      "key_events": [
+        "arrest-trial",
+        "crucifixion"
+      ]
+    },
+    {
+      "id": "caiaphas",
+      "name": "가야바",
+      "role": "예수의 죽음을 주도한 대제사장",
+      "era": "jerusalem",
+      "summary": "당시 유대의 대제사장으로, 예수를 붙잡아 심문하고 죽이기로 결정한 사람이다.",
+      "turning_point": "공의회에서 예수의 사형을 주도함",
+      "key_events": [
+        "arrest-trial",
+        "crucifixion"
+      ]
+    },
+    {
+      "id": "herod-antipas",
+      "name": "헤롯 안티파스",
+      "role": "갈릴리의 분봉왕",
+      "era": "jerusalem",
+      "summary": "갈릴리를 다스리던 왕으로, 세례 요한을 죽인 사람이다. 재판 때 예수를 조롱하고 빌라도에게 돌려보냈다.",
+      "turning_point": "재판에서 예수를 조롱하고 빌라도에게 돌려보냄",
+      "key_events": [
+        "arrest-trial"
+      ]
+    },
+    {
+      "id": "herod-great",
+      "name": "헤롯 대왕",
+      "role": "아기 예수를 죽이려 한 왕",
+      "era": "birth",
+      "summary": "유대의 왕으로, 동방 박사들에게서 메시아의 탄생 소식을 듣고 베들레헴의 아기들을 죽이라고 명령했다.",
+      "turning_point": "메시아의 탄생을 듣고 아기들을 죽이라고 명령함",
+      "key_events": [
+        "magi",
+        "flight-egypt"
+      ]
+    },
+    {
+      "id": "stephen",
+      "name": "스데반",
+      "role": "첫 순교자",
+      "era": "church",
+      "summary": "교회에서 뽑힌 첫 일곱 집사 중 한 사람으로, 지혜와 성령이 충만했다. 복음을 전하다가 돌에 맞아 죽은 첫 순교자가 되었다.",
+      "turning_point": "복음을 전하다 돌에 맞아 첫 순교자가 됨",
+      "key_events": [
+        "stephen-martyrdom",
+        "scattering"
+      ]
+    },
+    {
+      "id": "philip",
+      "name": "빌립(집사)",
+      "role": "사마리아와 에디오피아에 복음을 전한 집사",
+      "era": "church",
+      "summary": "스데반과 함께 뽑힌 일곱 집사 중 한 사람으로, 핍박으로 흩어진 뒤 사마리아에 복음을 전하고 에디오피아 내시에게 세례를 베풀었다.",
+      "turning_point": "흩어진 자리에서 사마리아와 이방인에게 복음을 전함",
+      "key_events": [
+        "scattering",
+        "philip-ethiopian"
+      ]
+    },
+    {
+      "id": "paul",
+      "name": "바울",
+      "role": "이방의 사도",
+      "era": "mission",
+      "summary": "본래 사울이라는 이름으로 교회를 핍박하던 바리새인이었으나, 다메섹 길에서 부활하신 예수를 만나 이방인에게 복음을 전하는 사도가 되었다.",
+      "turning_point": "교회를 핍박하던 자에서 이방의 사도가 됨",
+      "key_events": [
+        "saul-conversion",
+        "paul-first-journey",
+        "jerusalem-council",
+        "paul-second-journey",
+        "paul-third-journey",
+        "paul-arrest",
+        "paul-rome"
+      ]
+    },
+    {
+      "id": "barnabas",
+      "name": "바나바",
+      "role": "격려의 사람, 바울의 동역자",
+      "era": "mission",
+      "summary": "구브로 출신 레위인으로, 교회에서 격려의 아들이라 불렸다. 사울을 안디옥으로 데려오고 함께 첫 전도여행을 떠났다.",
+      "turning_point": "사울을 데려와 함께 복음을 전한 동역자가 됨",
+      "key_events": [
+        "antioch-church",
+        "paul-first-journey",
+        "jerusalem-council",
+        "paul-second-journey"
+      ]
+    },
+    {
+      "id": "silas",
+      "name": "실라",
+      "role": "바울의 2차 여행 동역자",
+      "era": "mission",
+      "summary": "예루살렘 교회의 지도자 중 한 사람으로, 바울과 함께 2차 전도여행을 떠나 빌립보에서 함께 갇히기도 했다.",
+      "turning_point": "바울과 함께 빌립보 감옥에서 찬송함",
+      "key_events": [
+        "paul-second-journey",
+        "lydia-philippi"
+      ]
+    },
+    {
+      "id": "timothy",
+      "name": "디모데",
+      "role": "바울의 영적 아들",
+      "era": "mission",
+      "summary": "루스드라 출신의 젊은 제자로, 바울이 2차 여행에서 데려가 아들처럼 길러낸 동역자. 에베소 교회를 맡았다.",
+      "turning_point": "바울의 동역자에서 에베소 교회의 지도자가 됨",
+      "key_events": [
+        "paul-second-journey",
+        "paul-third-journey"
+      ]
+    },
+    {
+      "id": "luke",
+      "name": "누가",
+      "role": "의사이자 누가복음·사도행전의 저자",
+      "era": "mission",
+      "summary": "의사이자 바울의 동역자로, 드로아에서 합류해 바울과 함께 다녔다. 예수와 초대교회의 이야기를 누가복음과 사도행전에 기록했다.",
+      "turning_point": "바울과 함께 다니며 복음서와 사도행전을 기록함",
+      "key_events": [
+        "paul-second-journey",
+        "paul-rome",
+        "gospels-written"
+      ]
+    },
+    {
+      "id": "mark",
+      "name": "마가",
+      "role": "마가복음의 저자",
+      "era": "mission",
+      "summary": "예루살렘 출신으로, 바울과 바나바의 1차 여행에 함께했다가 돌아온 일로 다툼이 있었으나, 나중에는 바울과 베드로 모두에게 귀한 동역자가 되었다.",
+      "turning_point": "1차 여행에서 돌아온 일로 다투었으나 나중에 회복됨",
+      "key_events": [
+        "paul-first-journey",
+        "gospels-written"
+      ]
+    },
+    {
+      "id": "james-brother",
+      "name": "야고보(예수의 동생)",
+      "role": "예루살렘 교회의 기둥",
+      "era": "church",
+      "summary": "예수의 동생으로, 처음에는 예수를 믿지 않았으나 부활하신 예수를 만나 예루살렘 교회의 지도자가 되었다.",
+      "turning_point": "예수를 믿지 않던 동생에서 예루살렘 교회의 기둥이 됨",
+      "key_events": [
+        "jerusalem-council",
+        "paul-arrest"
+      ]
+    },
+    {
+      "id": "cornelius",
+      "name": "고넬료",
+      "role": "이방인에게 열린 복음의 문",
+      "era": "church",
+      "summary": "가이사랴에 있던 로마 백부장으로, 하나님을 경외하던 사람이었다. 베드로가 그의 집에서 복음을 전하면서 이방인에게도 성령이 내려졌다.",
+      "turning_point": "이방인으로서는 처음으로 복음을 받고 세례를 받음",
+      "key_events": [
+        "peter-cornelius"
+      ]
+    },
+    {
+      "id": "lydia",
+      "name": "루디아",
+      "role": "빌립보 교회의 첫 열매",
+      "era": "mission",
+      "summary": "두아디라에서 온 자주 장사로, 하나님을 경외하던 여인이었다. 빌립보에서 바울의 말을 듣고 세례를 받고 자기 집을 교회의 모임 장소로 내주었다.",
+      "turning_point": "유럽에서 복음을 처음 받고 집을 교회에 내줌",
+      "key_events": [
+        "lydia-philippi"
+      ]
+    },
+    {
+      "id": "aquila",
+      "name": "아굴라",
+      "role": "바울과 함께 일한 천막 만드는 동역자",
+      "era": "mission",
+      "summary": "본도 출신 유대인으로, 로마에서 쫓겨나 고린도에 살던 천막 만드는 사람. 아내 브리스길라와 함께 바울을 도왔다.",
+      "turning_point": "고린도에서 바울을 맞이해 함께 사역함",
+      "key_events": [
+        "paul-second-journey",
+        "paul-third-journey"
+      ]
+    },
+    {
+      "id": "priscilla",
+      "name": "브리스길라",
+      "role": "아볼로를 가르친 동역자",
+      "era": "mission",
+      "summary": "아굴라의 아내로, 남편과 함께 천막을 만들며 바울을 도왔다. 에베소에서 아볼로에게 하나님의 도를 더 정확히 가르쳤다.",
+      "turning_point": "아볼로에게 하나님의 도를 더 정확히 가르침",
+      "key_events": [
+        "paul-second-journey",
+        "paul-third-journey"
+      ]
+    },
+    {
+      "id": "apollos",
+      "name": "아볼로",
+      "role": "말 잘하는 전도자",
+      "era": "mission",
+      "summary": "알렉산드리아 출신으로 성경을 잘 알고 말도 잘하던 사람이었다. 에베소에서 아굴라와 브리스길라에게 더 정확한 가르침을 받고 고린도에서 힘 있게 복음을 전했다.",
+      "turning_point": "더 정확한 가르침을 받고 고린도에서 복음을 전함",
+      "key_events": [
+        "paul-third-journey"
+      ]
+    },
+    {
+      "id": "ananias",
+      "name": "아나니아(다메섹)",
+      "role": "사울에게 안수한 제자",
+      "era": "church",
+      "summary": "다메섹에 살던 제자로, 핍박자 사울에게 가라는 하나님의 말씀을 듣고 두려움 속에서도 찾아가 안수하고 세례를 베풀었다.",
+      "turning_point": "핍박자 사울에게 찾아가 안수하고 세례를 베풂",
+      "key_events": [
+        "saul-conversion"
+      ]
+    },
+    {
+      "id": "matthias",
+      "name": "맛디아",
+      "role": "유다를 대신한 열두 번째 사도",
+      "era": "church",
+      "summary": "예수의 부활 이후, 가룟 유다를 대신할 사도로 제비 뽑혀 뽑힌 사람. 열두 사도의 빈자리를 채웠다.",
+      "turning_point": "제비로 뽑혀 열두 사도 중 한 사람이 됨",
+      "key_events": [
+        "ascension"
+      ]
+    },
+    {
+      "id": "joseph-arimathea",
+      "name": "요셉(아리마대)",
+      "role": "예수를 장사 지낸 의원",
+      "era": "jerusalem",
+      "summary": "유대의 공회 의원으로, 남몰래 예수를 따르던 사람이었다. 십자가에 달리신 예수의 시신을 자기 새 무덤에 모셨다.",
+      "turning_point": "숨은 제자에서 예수의 장례를 주관한 사람이 됨",
+      "key_events": [
+        "burial"
+      ]
+    },
+    {
+      "id": "samaritan-woman",
+      "name": "사마리아 여인",
+      "role": "예수와 대화한 사마리아 여인",
+      "era": "galilee",
+      "summary": "수가 성 우물가에서 예수를 만난 여인으로, 예수가 메시아임을 알고 자기 동네 사람들에게 알렸다.",
+      "turning_point": "우물가에서 예수를 만나 동네에 메시아를 알림",
+      "key_events": [
+        "samaritan-woman"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": "mary",
+      "to": "jesus",
+      "type": "가족",
+      "event": "jesus-birth",
+      "note": "예수를 낳아 기른 어머니"
+    },
+    {
+      "from": "joseph",
+      "to": "jesus",
+      "type": "가족",
+      "event": "jesus-birth",
+      "note": "법으로 예수의 아버지인 목수"
+    },
+    {
+      "from": "mary",
+      "to": "joseph",
+      "type": "부부",
+      "event": "jesus-birth",
+      "note": "약혼한 사이에서 천사의 말을 듣고 결혼함"
+    },
+    {
+      "from": "john-baptist",
+      "to": "jesus",
+      "type": "가족",
+      "event": "jesus-baptism",
+      "note": "세례 요한은 예수의 친척이자 길을 준비한 선구자"
+    },
+    {
+      "from": "mary",
+      "to": "james-brother",
+      "type": "가족",
+      "event": "ascension",
+      "note": "야고보는 마리아의 아들, 예수의 동생"
+    },
+    {
+      "from": "martha",
+      "to": "mary-bethany",
+      "type": "남매",
+      "event": "bethany-home",
+      "note": "베다니에서 함께 살던 자매"
+    },
+    {
+      "from": "martha",
+      "to": "lazarus",
+      "type": "남매",
+      "event": "lazarus",
+      "note": "베다니 남매, 나사로가 죽자 예수께 호소함"
+    },
+    {
+      "from": "mary-bethany",
+      "to": "lazarus",
+      "type": "남매",
+      "event": "lazarus",
+      "note": "베다니 남매"
+    },
+    {
+      "from": "james-zebedee",
+      "to": "john",
+      "type": "남매",
+      "event": "first-disciples",
+      "note": "세베대의 두 아들로 함께 부름 받음"
+    },
+    {
+      "from": "aquila",
+      "to": "priscilla",
+      "type": "부부",
+      "event": "paul-second-journey",
+      "note": "함께 천막을 만들며 바울을 도운 부부"
+    },
+    {
+      "from": "jesus",
+      "to": "peter",
+      "type": "스승-제자",
+      "event": "first-disciples",
+      "note": "예수가 사람 낚는 어부가 되라고 부르심"
+    },
+    {
+      "from": "jesus",
+      "to": "john",
+      "type": "스승-제자",
+      "event": "first-disciples",
+      "note": "예수가 가장 아낀 제자"
+    },
+    {
+      "from": "jesus",
+      "to": "james-zebedee",
+      "type": "스승-제자",
+      "event": "first-disciples",
+      "note": "열두 제자 중 한 사람으로 부름 받음"
+    },
+    {
+      "from": "jesus",
+      "to": "matthew",
+      "type": "스승-제자",
+      "event": "calling-matthew",
+      "note": "세리였던 마태를 제자로 부르심"
+    },
+    {
+      "from": "jesus",
+      "to": "thomas",
+      "type": "스승-제자",
+      "event": "thomas",
+      "note": "의심하던 도마에게 부활의 몸을 보이심"
+    },
+    {
+      "from": "jesus",
+      "to": "judas",
+      "type": "스승-제자",
+      "event": "judas-betrayal",
+      "note": "열두 제자였으나 은 삼십에 배신함"
+    },
+    {
+      "from": "paul",
+      "to": "timothy",
+      "type": "스승-제자",
+      "event": "paul-second-journey",
+      "note": "바울이 아들처럼 길러낸 동역자"
+    },
+    {
+      "from": "priscilla",
+      "to": "apollos",
+      "type": "스승-제자",
+      "event": "paul-third-journey",
+      "note": "아볼로에게 하나님의 도를 더 정확히 가르침"
+    },
+    {
+      "from": "barnabas",
+      "to": "paul",
+      "type": "동역/협력",
+      "event": "paul-first-journey",
+      "note": "함께 1차 전도여행을 떠난 동역자이자 사울의 후원자"
+    },
+    {
+      "from": "paul",
+      "to": "silas",
+      "type": "동역/협력",
+      "event": "paul-second-journey",
+      "note": "2차 전도여행의 동역자"
+    },
+    {
+      "from": "paul",
+      "to": "luke",
+      "type": "동역/협력",
+      "event": "paul-second-journey",
+      "note": "드로아에서 합류해 함께 다닌 동역자"
+    },
+    {
+      "from": "peter",
+      "to": "john",
+      "type": "동역/협력",
+      "event": "peter-john-healing",
+      "note": "성전 미문에서 함께 앉은뱅이를 일으킴"
+    },
+    {
+      "from": "aquila",
+      "to": "paul",
+      "type": "동역/협력",
+      "event": "paul-second-journey",
+      "note": "고린도에서 천막 만드는 일을 함께하며 동역함"
+    },
+    {
+      "from": "peter",
+      "to": "mark",
+      "type": "동역/협력",
+      "event": "gospels-written",
+      "note": "마가는 베드로의 동역자이자 마가복음의 전승자"
+    },
+    {
+      "from": "nicodemus",
+      "to": "joseph-arimathea",
+      "type": "동역/협력",
+      "event": "burial",
+      "note": "함께 예수의 시신을 장사 지냄"
+    },
+    {
+      "from": "peter",
+      "to": "cornelius",
+      "type": "동역/협력",
+      "event": "peter-cornelius",
+      "note": "베드로가 이방인 고넬료의 집에서 복음을 전하고 세례를 베풂"
+    },
+    {
+      "from": "paul",
+      "to": "lydia",
+      "type": "동역/협력",
+      "event": "lydia-philippi",
+      "note": "루디아의 집이 빌립보 교회의 모임 장소가 됨"
+    },
+    {
+      "from": "ananias",
+      "to": "paul",
+      "type": "동역/협력",
+      "event": "saul-conversion",
+      "note": "다메섹에서 사울에게 안수하고 세례를 베풂"
+    },
+    {
+      "from": "peter",
+      "to": "matthias",
+      "type": "동역/협력",
+      "event": "ascension",
+      "note": "가룟 유다를 대신할 사도로 맛디아를 세움"
+    },
+    {
+      "from": "philip",
+      "to": "stephen",
+      "type": "동역/협력",
+      "event": "stephen-martyrdom",
+      "note": "함께 뽑힌 일곱 집사 중 한 사람"
+    },
+    {
+      "from": "paul",
+      "to": "mark",
+      "type": "갈등",
+      "event": "paul-first-journey",
+      "note": "1차 여행 중 마가가 돌아가 바울과 바나바가 다툼"
+    },
+    {
+      "from": "paul",
+      "to": "barnabas",
+      "type": "갈등",
+      "event": "paul-second-journey",
+      "note": "마가 문제로 바나바와 갈라져 따로 여행을 떠남"
+    },
+    {
+      "from": "caiaphas",
+      "to": "jesus",
+      "type": "갈등",
+      "event": "arrest-trial",
+      "note": "대제사장 가야바가 예수의 사형을 주도함"
+    },
+    {
+      "from": "pilate",
+      "to": "jesus",
+      "type": "갈등",
+      "event": "arrest-trial",
+      "note": "빌라도는 무죄를 알면서도 십자가형을 선고함"
+    },
+    {
+      "from": "james-brother",
+      "to": "paul",
+      "type": "갈등",
+      "event": "jerusalem-council",
+      "note": "율법 문제로 날카롭게 논쟁했으나 공의회에서 합의에 이름"
+    },
+    {
+      "from": "judas",
+      "to": "jesus",
+      "type": "배신",
+      "event": "judas-betrayal",
+      "note": "은 삼십에 스승을 팔아넘김"
+    },
+    {
+      "from": "peter",
+      "to": "jesus",
+      "type": "배신",
+      "event": "arrest-trial",
+      "note": "닭 울기 전 세 번 부인함"
+    },
+    {
+      "from": "paul",
+      "to": "stephen",
+      "type": "박해",
+      "event": "stephen-martyrdom",
+      "note": "사울은 스데반을 돌로 치는 일을 찬동함"
+    },
+    {
+      "from": "herod-great",
+      "to": "jesus",
+      "type": "박해",
+      "event": "flight-egypt",
+      "note": "아기 예수를 죽이려고 베들레헴 아이들을 살해함"
+    },
+    {
+      "from": "caiaphas",
+      "to": "stephen",
+      "type": "박해",
+      "event": "stephen-martyrdom",
+      "note": "공의회에서 스데반을 심문하고 돌로 치게 함"
+    },
+    {
+      "from": "jesus",
+      "to": "peter",
+      "type": "회복",
+      "event": "resurrection",
+      "note": "부활 후 내 양을 먹이라 하며 베드로를 다시 세우심"
+    },
+    {
+      "from": "herod-antipas",
+      "to": "pilate",
+      "type": "회복",
+      "event": "arrest-trial",
+      "note": "재판 과정에서 두 사람이 친구가 됨"
+    },
+    {
+      "from": "paul",
+      "to": "mark",
+      "type": "회복",
+      "event": "peter-paul-martyrdom",
+      "note": "말년에 마가를 내게 유익한 자라 부르며 관계를 회복함"
+    },
+    {
+      "from": "jesus",
+      "to": "zacchaeus",
+      "type": "회복",
+      "event": "zacchaeus",
+      "note": "삭개오가 회개하고 빼앗은 것을 네 배로 갚겠다고 함"
+    },
+    {
+      "from": "jesus",
+      "to": "mary-magdalene",
+      "type": "회복",
+      "event": "resurrection",
+      "note": "부활의 첫 증인으로 세우심"
+    }
+  ]
+}
